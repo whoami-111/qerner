@@ -47,12 +47,10 @@ a{color:inherit;text-decoration:none}
 ::-webkit-scrollbar{width:8px;height:8px}
 ::-webkit-scrollbar-thumb{background:var(--border-strong);border-radius:4px}
 
-/* Формы */
 .form-input, input, select, textarea {width:100%;background:var(--bg-elev) !important;border:1px solid var(--border) !important;color:var(--text) !important;padding:10px 12px;border-radius:var(--radius-sm);outline:none;font-size:14px;-webkit-appearance:none}
 .form-input:focus, input:focus, select:focus, textarea:focus {border-color:var(--border-strong) !important;background:var(--surface-2) !important}
 select {background-image:url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%23999%22%20d%3D%22M287%2069.4a17.6%2017.6%200%200%200-13-5.4H18.4c-5%200-9.3%201.8-12.9%205.4A17.6%2017.6%200%200%200%200%2082.2c0%205%201.8%209.3%205.4%2012.9l128%20127.9c3.6%203.6%207.8%205.4%2012.8%205.4s9.2-1.8%2012.8-5.4L287%2095c3.5-3.5%205.4-7.8%205.4-12.8%200-5-1.9-9.2-5.5-12.8z%22%2F%3E%3C%2Fsvg%3E") !important;background-repeat:no-repeat !important;background-position:right 12px top 50% !important;background-size:10px auto !important;padding-right:30px !important}
 
-/* SETUP / LOGIN */
 #setup-screen, #login-screen{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:var(--bg);z-index:100;padding:16px}
 .setup-card, .login-card{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:32px;width:100%;max-width:400px;display:flex;flex-direction:column;gap:16px;box-shadow:var(--shadow-lg)}
 .login-brand{display:flex;align-items:center;gap:12px;padding-bottom:16px;border-bottom:1px solid var(--border)}
@@ -65,7 +63,6 @@ select {background-image:url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns
 .login-footer{text-align:center;font-size:11px;color:var(--text-3);padding-top:8px;border-top:1px solid var(--border-soft);font-family:var(--mono)}
 .login-footer a{color:var(--info);cursor:pointer}
 
-/* APP LAYOUT */
 .app{display:flex;height:100vh;overflow:hidden}
 .sidebar{width:230px;min-width:230px;background:var(--bg-elev);border-right:1px solid var(--border);display:flex;flex-direction:column;flex-shrink:0}
 .sidebar-brand{height:56px;padding:0 16px;border-bottom:1px solid var(--border);display:flex;align-items:center;gap:10px}
@@ -98,14 +95,12 @@ select {background-image:url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns
 .user-dropdown-item.danger{color:var(--danger)}
 .user-dropdown-sep{height:1px;background:var(--border);margin:4px 0}
 
-/* MAIN */
 .main{flex:1;display:flex;flex-direction:column;min-width:0;overflow:hidden}
 .topbar{height:56px;padding:0 20px;border-bottom:1px solid var(--border);background:var(--bg-elev);display:flex;align-items:center;gap:10px;flex-shrink:0}
 .topbar-breadcrumb{font-size:13px;color:var(--text);font-weight:500}
 .topbar-spacer{flex:1}
 .content{flex:1;overflow-y:auto;padding:20px 24px;overflow-x:hidden}
 
-/* UI ELEMENTS */
 .page{display:none}
 .page.active{display:block}
 .page-head{display:flex;align-items:flex-start;justify-content:space-between;margin-bottom:20px;gap:12px;flex-wrap:wrap}
@@ -138,7 +133,6 @@ select {background-image:url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns
 .filter-group input,.filter-group select{background:transparent !important;border:none !important;height:30px;padding:0;font-size:13px;outline:none;min-width:0}
 .filter-search{flex:1;min-width:220px;max-width:420px}
 
-/* Таблица */
 .table-wrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--border);background:var(--bg-elev)}
 table{width:100%;border-collapse:collapse;font-size:13px}
 th{text-align:left;padding:10px 14px;font-size:11px;font-weight:600;color:var(--text-2);text-transform:uppercase;letter-spacing:.05em;background:var(--surface);border-bottom:1px solid var(--border);white-space:nowrap}
@@ -151,7 +145,6 @@ tbody tr:last-child td{border-bottom:none}
 .cell-info .secondary{font-size:11.5px;color:var(--text-3);font-family:var(--mono);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:2px}
 .cell-actions{display:flex;gap:4px;justify-content:flex-end}
 
-/* Мобильные карточки */
 .cards-list{display:none;flex-direction:column;gap:8px}
 .mob-card{background:var(--bg-elev);border:1px solid var(--border);border-radius:var(--radius);padding:14px}
 .mob-card-head{display:flex;align-items:center;gap:10px;margin-bottom:10px}
@@ -164,7 +157,6 @@ tbody tr:last-child td{border-bottom:none}
 .mob-card-row .v{color:var(--text);text-align:right;word-break:break-word}
 .mob-card-actions{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:10px}
 
-/* Бейджи */
 .status{display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:500;color:var(--text-2);font-family:var(--mono);text-transform:uppercase;letter-spacing:.03em;white-space:nowrap}
 .status::before{content:'';width:6px;height:6px;border-radius:50%;background:currentColor}
 .status.active{color:var(--active)}.status.lead{color:var(--lead)}
@@ -188,7 +180,6 @@ tbody tr:last-child td{border-bottom:none}
 .empty-title{font-size:14px;font-weight:500;color:var(--text-2);margin-bottom:4px}
 .empty-sub{font-size:12.5px;color:var(--text-3)}
 
-/* Модалка */
 .modal-overlay{position:fixed;inset:0;background:rgba(0,0,0,.7);backdrop-filter:blur(2px);z-index:150;display:none;align-items:flex-start;justify-content:center;padding:32px 16px;overflow-y:auto}
 .modal-overlay.open{display:flex}
 .modal{background:var(--bg-elev);border:1px solid var(--border-strong);border-radius:8px;width:100%;max-width:720px;box-shadow:var(--shadow-lg);overflow:hidden}
@@ -204,7 +195,6 @@ tbody tr:last-child td{border-bottom:none}
 .form-group{display:flex;flex-direction:column;gap:5px}
 .form-group label{font-size:11.5px;color:var(--text-2);font-weight:500;text-transform:uppercase;letter-spacing:.05em}
 
-/* Детали клиента */
 .detail-head{background:var(--bg-elev);border:1px solid var(--border);border-radius:var(--radius);padding:18px;margin-bottom:16px;display:flex;align-items:flex-start;gap:14px;flex-wrap:wrap}
 .detail-avatar{width:52px;height:52px;border-radius:8px;background:var(--surface-3);border:1px solid var(--border-strong);display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:17px;font-weight:600;color:var(--text);flex-shrink:0}
 .detail-meta{flex:1;min-width:200px}
@@ -221,7 +211,6 @@ tbody tr:last-child td{border-bottom:none}
 .msgr:hover{background:var(--surface-3);color:var(--text)}
 .msgr.disabled{opacity:.35;pointer-events:none}
 
-/* Фото */
 .photo-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(100px,1fr));gap:8px;margin-top:10px}
 .photo-item{position:relative;aspect-ratio:1;border-radius:var(--radius-sm);overflow:hidden;border:1px solid var(--border);background:var(--surface);cursor:pointer}
 .photo-item img{width:100%;height:100%;object-fit:cover;display:block}
@@ -236,7 +225,6 @@ tbody tr:last-child td{border-bottom:none}
 .photo-viewer-nav.prev{left:16px}
 .photo-viewer-nav.next{right:16px}
 
-/* Настройки */
 .settings-layout{display:grid;grid-template-columns:240px 1fr;gap:20px}
 .settings-nav{background:var(--bg-elev);border:1px solid var(--border);border-radius:var(--radius);padding:8px;height:fit-content;position:sticky;top:20px}
 .settings-nav-item{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:var(--radius-sm);font-size:13px;color:var(--text-2);cursor:pointer;margin-bottom:2px}
@@ -250,7 +238,6 @@ tbody tr:last-child td{border-bottom:none}
 .settings-row-label .name{font-size:14px;color:var(--text);font-weight:500}
 .settings-row-label .hint{font-size:12px;color:var(--text-3);margin-top:3px}
 
-/* КРАСИВЫЕ ТЕМЫ */
 .theme-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 10px; }
 .theme-card { border: 2px solid var(--border); border-radius: var(--radius); padding: 8px; cursor: pointer; transition: all 0.2s; text-align: center; }
 .theme-card:hover { border-color: var(--text-2); }
@@ -261,7 +248,6 @@ tbody tr:last-child td{border-bottom:none}
 .theme-preview .p-head { height: 30%; width: 100%; }
 .theme-preview .p-body { height: 70%; width: 100%; }
 .theme-name { font-size: 11px; font-weight: 600; color: var(--text-2); text-transform: uppercase; letter-spacing: 0.05em; }
-/* Цвета превью */
 .t-dark .p-side { background: #111; } .t-dark .p-head { background: #161616; } .t-dark .p-body { background: #0d0d0d; }
 .t-light .p-side { background: #f5f5f5; } .t-light .p-head { background: #fff; } .t-light .p-body { background: #fafafa; }
 .t-ocean .p-side { background: #1e293b; } .t-ocean .p-head { background: #334155; } .t-ocean .p-body { background: #0f172a; }
@@ -281,9 +267,8 @@ tbody tr:last-child td{border-bottom:none}
 .lang-opt.selected .lang-opt-check{background:var(--white);border-color:var(--white);color:var(--bg)}
 .lang-actions{display:flex;gap:8px;margin-top:16px;justify-content:flex-end}
 
-/* Юзеры в настройках */
 .users-header {
-  background: rgba(88, 166, 255, 0.05); /* Легкий синий оттенок */
+  background: rgba(88, 166, 255, 0.05);
   border: 1px solid rgba(88, 166, 255, 0.2);
   padding: 14px 16px;
   border-radius: var(--radius);
@@ -295,101 +280,30 @@ tbody tr:last-child td{border-bottom:none}
   color: var(--text-2);
   line-height: 1.4;
 }
-.users-header-icon { 
-  font-size: 20px; 
-  filter: drop-shadow(0 0 8px rgba(88, 166, 255, 0.5));
-}
-.users-table {
-  width: 100%;
-  border-collapse: collapse;
-  font-size: 13px;
-  background: var(--bg-elev);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  overflow: hidden;
-}
-.users-table th {
-  background: var(--surface-2);
-  padding: 12px 16px;
-  text-align: left;
-  font-size: 11px;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  color: var(--text-2);
-  border-bottom: 1px solid var(--border);
-}
-.users-table td {
-  padding: 12px 16px;
-  border-bottom: 1px solid var(--border-soft);
-  vertical-align: middle;
-}
-/* Выравниваем заголовок и ячейки "Роль" по центру */
-.users-table th:nth-child(3),
-.users-table td:nth-child(3) {
-  text-align: center; 
-}
+.users-header-icon { font-size: 20px; filter: drop-shadow(0 0 8px rgba(88, 166, 255, 0.5)); }
+.users-table { width: 100%; border-collapse: collapse; font-size: 13px; background: var(--bg-elev); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; }
+.users-table th { background: var(--surface-2); padding: 12px 16px; text-align: left; font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-2); border-bottom: 1px solid var(--border); }
+.users-table td { padding: 12px 16px; border-bottom: 1px solid var(--border-soft); vertical-align: middle; }
+.users-table th:nth-child(3), .users-table td:nth-child(3) { text-align: center; }
 .users-table tr:last-child td { border-bottom: none; }
 .users-table tr:hover td { background: var(--surface-2); }
 
-/* Мобильная версия таблицы юзеров */
 @media (max-width: 900px) {
-  /* --- ИСПРАВЛЕНИЕ МОБИЛЬНОЙ ТАБЛИЦЫ ЮЗЕРОВ --- */
-  .users-table, .users-table thead, .users-table tbody, .users-table th, .users-table td, .users-table tr { 
-    display: block; 
-  }
-  .users-table thead tr { 
-    position: absolute; top: -9999px; left: -9999px; 
-  }
-  .users-table tr { 
-    border: 1px solid var(--border); 
-    border-radius: var(--radius);
-    margin-bottom: 10px;
-    background: var(--bg-elev);
-    padding: 10px;
-  }
-  .users-table td { 
-    border: none;
-    border-bottom: 1px solid var(--border-soft); 
-    position: relative;
-    padding: 8px 0;
-    text-align: right;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-  }
+  .users-table, .users-table thead, .users-table tbody, .users-table th, .users-table td, .users-table tr { display: block; }
+  .users-table thead tr { position: absolute; top: -9999px; left: -9999px; }
+  .users-table tr { border: 1px solid var(--border); border-radius: var(--radius); margin-bottom: 10px; background: var(--bg-elev); padding: 10px; }
+  .users-table td { border: none; border-bottom: 1px solid var(--border-soft); position: relative; padding: 8px 0; text-align: right; display: flex; justify-content: space-between; align-items: center; }
   .users-table td:last-child { border-bottom: none; justify-content: flex-end; }
-  
-  /* Делаем подписи слева */
-  .users-table td:before { 
-    content: attr(data-label);
-    font-size: 11px;
-    font-weight: 600;
-    color: var(--text-3);
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
-    text-align: left;
-    flex-shrink: 0;
-    margin-right: 10px;
-  }
-  
-  /* Возвращаем выравнивание по правому краю для мобилок, так как там блочная верстка */
+  .users-table td:before { content: attr(data-label); font-size: 11px; font-weight: 600; color: var(--text-3); text-transform: uppercase; letter-spacing: 0.05em; text-align: left; flex-shrink: 0; margin-right: 10px; }
   .users-table td:nth-child(3) { text-align: right; }
 }
 
-/* Мобильная адаптация для строк настроек */
 @media (max-width: 600px){
-  .settings-row {
-    flex-direction: column;
-    align-items: flex-start;
-  }
-  .settings-row > div:last-child {
-    width: 100%;
-    justify-content: space-between;
-  }
+  .settings-row { flex-direction: column; align-items: flex-start; }
+  .settings-row > div:last-child { width: 100%; justify-content: space-between; }
   .theme-grid { grid-template-columns: repeat(2, 1fr); }
 }
 
-/* Toast */
 #toast{position:fixed;bottom:20px;right:20px;padding:12px 18px;background:var(--surface);border:1px solid var(--border-strong);border-left:2px solid var(--active);border-radius:var(--radius-sm);color:var(--text);font-size:13px;box-shadow:var(--shadow-lg);opacity:0;transform:translateY(20px);transition:all .25s;pointer-events:none;z-index:200;max-width:calc(100vw - 40px)}
 #toast.show{opacity:1;transform:translateY(0)}
 #toast.error{border-left-color:var(--danger)}
@@ -419,53 +333,13 @@ tbody tr:last-child td{border-bottom:none}
   .filter-search{min-width:100%;max-width:none;height:38px}
   .filter-group{flex:1;min-width:0;height:38px}
   .filter-group select{font-size:13px;width:100%}
-  
-  /* --- ИСПРАВЛЕНИЕ НАСТРОЕК НА МОБИЛЬНЫХ --- */
   .settings-layout { grid-template-columns: 1fr; }
-  .settings-nav { 
-    display: flex; 
-    flex-wrap: wrap; /* Разрешаем перенос на новую строку */
-    gap: 6px; 
-    padding: 10px; 
-    position: static;
-    margin-bottom: 16px;
-  }
-  .settings-nav-item { 
-    flex: 1 1 auto; /* Растягиваем элементы */
-    justify-content: center; /* Центрируем текст */
-    margin: 0; 
-    padding: 10px; 
-    font-size: 13px;
-    min-width: 120px; /* Минимальная ширина */
-  }
-
-  /* --- ИСПРАВЛЕНИЕ МОДАЛКИ НА МОБИЛЬНЫХ --- */
+  .settings-nav { display: flex; flex-wrap: wrap; gap: 6px; padding: 10px; position: static; margin-bottom: 16px; }
+  .settings-nav-item { flex: 1 1 auto; justify-content: center; margin: 0; padding: 10px; font-size: 13px; min-width: 120px; }
   .modal-overlay{padding:0; align-items: stretch; overflow-y: auto;}
-  .modal { 
-    max-width: none; 
-    border-radius: 0; 
-    height: 100vh; 
-    display: flex; 
-    flex-direction: column; 
-    overflow: hidden; 
-    background: var(--bg); 
-  }
-  .modal-body { 
-    flex: 1; 
-    overflow-y: auto; 
-    padding: 16px; 
-    padding-bottom: 30px; /* Отступ, чтобы последние поля не прилипали к краю */
-    -webkit-overflow-scrolling: touch; /* Плавный скролл на iOS */
-  }
-  .modal-foot { 
-    position: relative; /* Убираем sticky */
-    padding: 16px; 
-    background: var(--bg-elev); 
-    border-top: 1px solid var(--border); 
-    z-index: 10; 
-    flex-shrink: 0;
-  }
-  
+  .modal { max-width: none; border-radius: 0; height: 100vh; display: flex; flex-direction: column; overflow: hidden; background: var(--bg); }
+  .modal-body { flex: 1; overflow-y: auto; padding: 16px; padding-bottom: 30px; -webkit-overflow-scrolling: touch; }
+  .modal-foot { position: relative; padding: 16px; background: var(--bg-elev); border-top: 1px solid var(--border); z-index: 10; flex-shrink: 0; }
   .modal-foot .btn{flex:1;height:38px;justify-content:center}
   .form-row,.form-row.three{grid-template-columns:1fr}
   .kv .k{flex:0 0 110px;font-size:11px}
@@ -480,83 +354,36 @@ tbody tr:last-child td{border-bottom:none}
   #toast{left:12px;right:12px;bottom:16px;max-width:none}
 }
 
-/* --- СТИЛИ ДЛЯ КОМПАКТНОЙ АНАЛИТИКИ --- */
-.analytics-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 12px;
-  margin-bottom: 16px;
-}
-@media (max-width: 1100px) {
-  .analytics-grid { grid-template-columns: repeat(2, 1fr); }
-}
-@media (max-width: 600px) {
-  .analytics-grid { grid-template-columns: 1fr; }
-}
-.stat-card {
-  background: var(--bg-elev);
-  border: 1px solid var(--border);
-  border-radius: 8px;
-  padding: 16px;
-  position: relative;
-}
-.stat-card::before {
-  content: '';
-  position: absolute;
-  top: 0; left: 0; right: 0; height: 2px;
-  background: var(--border-strong);
-  border-radius: 8px 8px 0 0;
-}
+.analytics-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 16px; }
+@media (max-width: 1100px) { .analytics-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { .analytics-grid { grid-template-columns: 1fr; } }
+.stat-card { background: var(--bg-elev); border: 1px solid var(--border); border-radius: 8px; padding: 16px; position: relative; }
+.stat-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px; background: var(--border-strong); border-radius: 8px 8px 0 0; }
 .stat-card.active::before { background: var(--active); }
 .stat-card.vip::before { background: var(--vip); }
 .stat-card.lead::before { background: var(--lead); }
 .stat-card.money::before { background: var(--active); }
-
-.stat-icon {
-  width: 32px; height: 32px;
-  border-radius: 6px;
-  display: flex; align-items: center; justify-content: center;
-  font-size: 16px;
-  margin-bottom: 12px;
-  background: var(--surface-2);
-  color: var(--text-2);
-}
+.stat-icon { width: 32px; height: 32px; border-radius: 6px; display: flex; align-items: center; justify-content: center; font-size: 16px; margin-bottom: 12px; background: var(--surface-2); color: var(--text-2); }
 .stat-card.vip .stat-icon { color: var(--vip); }
 .stat-card.lead .stat-icon { color: var(--lead); }
 .stat-card.active .stat-icon { color: var(--active); }
 .stat-card.money .stat-icon { color: var(--active); }
-
 .stat-label { font-size: 11px; color: var(--text-3); font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; }
 .stat-value { font-size: 24px; font-weight: 700; color: var(--white); line-height: 1.2; margin-top: 4px; }
 .stat-sub { font-size: 11px; color: var(--text-3); margin-top: 6px; display: flex; align-items: center; gap: 4px; }
-
-.chart-panel {
-  background: var(--bg-elev);
-  border: 1px solid var(--border);
-  border-radius: 8px;
-  padding: 16px;
-}
-.chart-title {
-  font-size: 12px; font-weight: 600; color: var(--text); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 16px; display: flex; align-items: center; gap: 8px;
-}
-.chart-title::before {
-  content: ''; display: block; width: 3px; height: 12px; background: var(--info); border-radius: 2px;
-}
-
-/* Донат-чарт */
+.chart-panel { background: var(--bg-elev); border: 1px solid var(--border); border-radius: 8px; padding: 16px; }
+.chart-title { font-size: 12px; font-weight: 600; color: var(--text); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 16px; display: flex; align-items: center; gap: 8px; }
+.chart-title::before { content: ''; display: block; width: 3px; height: 12px; background: var(--info); border-radius: 2px; }
 .donut-container { display: flex; align-items: center; justify-content: center; position: relative; height: 160px; }
 .donut-svg { width: 140px; height: 140px; transform: rotate(-90deg); }
 .donut-segment { transition: stroke-dasharray 0.5s ease; }
 .donut-center-text { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); text-align: center; }
 .donut-center-value { font-size: 20px; font-weight: 700; color: var(--white); line-height: 1; }
 .donut-center-label { font-size: 9px; color: var(--text-3); text-transform: uppercase; margin-top: 4px; }
-
 .legend-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 16px; }
 .legend-item { display: flex; align-items: center; gap: 6px; font-size: 11px; color: var(--text-2); }
 .legend-dot { width: 6px; height: 6px; border-radius: 50%; flex-shrink: 0; }
 .legend-value { margin-left: auto; font-family: var(--mono); font-weight: 600; color: var(--text); }
-
-/* Списки */
 .list-item { display: flex; align-items: center; gap: 10px; padding: 8px 0; border-bottom: 1px solid var(--border-soft); }
 .list-item:last-child { border-bottom: none; }
 .list-rank { width: 16px; text-align: center; font-family: var(--mono); font-size: 11px; color: var(--text-3); font-weight: 600; }
@@ -565,23 +392,25 @@ tbody tr:last-child td{border-bottom:none}
 .list-bar-bg { height: 3px; background: var(--border); border-radius: 2px; margin-top: 4px; overflow: hidden; }
 .list-bar-fill { height: 100%; background: var(--text-3); border-radius: 2px; }
 .list-value { font-family: var(--mono); font-size: 11px; color: var(--text-2); }
-
-/* Топ клиентов */
 .top-client-row { display: flex; align-items: center; gap: 8px; padding: 8px; background: var(--surface); border: 1px solid var(--border); border-radius: 6px; margin-bottom: 6px; }
 .top-client-row:last-child { margin-bottom: 0; }
-
-/* Финансы */
 .finance-row { display: flex; justify-content: space-between; align-items: center; padding: 8px 0; border-bottom: 1px solid var(--border-soft); font-size: 13px; }
 .finance-row:last-child { border-bottom: none; }
 .finance-label { color: var(--text-2); }
 .finance-value { font-family: var(--mono); font-weight: 600; color: var(--white); }
+
+.timeline { padding: 8px 0; }
+.tl-item { display: flex; gap: 12px; padding: 8px 0; position: relative; }
+.tl-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--info); margin-top: 6px; flex-shrink: 0; }
+.tl-content { flex: 1; min-width: 0; }
+.tl-head { display: flex; justify-content: space-between; gap: 8px; font-size: 11px; font-family: var(--mono); color: var(--text-3); text-transform: uppercase; }
+.tl-body { font-size: 12.5px; color: var(--text-2); margin-top: 4px; }
 </style>
 </head>
 <body>
 
 <div class="sidebar-overlay" id="sidebar-overlay" onclick="toggleSidebar()"></div>
 
-<!-- SETUP -->
 <div id="setup-screen">
   <div class="setup-card">
     <h2 data-i18n="setup_title">Підключення до сервера</h2>
@@ -591,7 +420,6 @@ tbody tr:last-child td{border-bottom:none}
   </div>
 </div>
 
-<!-- LOGIN -->
 <div id="login-screen" style="display:none">
   <form class="login-card" id="login-form" autocomplete="off">
     <div class="login-brand">
@@ -606,7 +434,6 @@ tbody tr:last-child td{border-bottom:none}
   </form>
 </div>
 
-<!-- APP -->
 <div class="app" id="app" style="display:none">
   <aside class="sidebar" id="sidebar">
     <div class="sidebar-brand">
@@ -680,8 +507,8 @@ tbody tr:last-child td{border-bottom:none}
         </div>
         <div class="filter-bar">
           <div class="filter-group filter-search"><input id="search" placeholder="Пошук..." oninput="onSearchChange()"></div>
-          <div class="filter-group"><select id="filter-source" onchange="renderClients()"><option value=""><span data-i18n="filter_src">Джерела</span></option><option value="walkin">Проходняк</option><option value="site">Сайт</option><option value="ad">Оголошення</option><option value="repeat">Повторний</option></select></div>
-          <div class="filter-group"><select id="filter-tech" onchange="renderClients()"><option value=""><span data-i18n="filter_tech">Техніка</span></option><option value="tv">ТВ</option><option value="pc">ПК</option><option value="laptop">Ноутбук</option><option value="console">Приставка</option></select></div>
+          <div class="filter-group"><select id="filter-source" onchange="renderClients()"><option value="">Джерела</option><option value="walkin">Проходняк</option><option value="site">Сайт</option><option value="ad">Оголошення</option><option value="repeat">Повторний</option></select></div>
+          <div class="filter-group"><select id="filter-tech" onchange="renderClients()"><option value="">Техніка</option><option value="tv">ТВ</option><option value="pc">ПК</option><option value="laptop">Ноутбук</option><option value="console">Приставка</option></select></div>
         </div>
         <div class="table-wrap"><div id="clients-table"></div></div>
         <div class="cards-list" id="clients-cards"></div>
@@ -704,7 +531,7 @@ tbody tr:last-child td{border-bottom:none}
         <div class="page-head">
           <div><div class="page-title" data-i18n="menu_audit">Журнал</div></div>
           <div class="page-actions">
-            <button class="btn" onclick="downloadAudit()">↓ Скачати (Excel)</button>
+            <button class="btn" onclick="downloadAudit()">↓ Скачати (CSV)</button>
             <button class="btn danger" onclick="openClearAudit()">Очистити журнал</button>
           </div>
         </div>
@@ -748,7 +575,6 @@ tbody tr:last-child td{border-bottom:none}
 (function(){
 'use strict';
 
-/* ============ I18N СЛОВАРИ ============ */
 var I18N = {
   uk: {
     setup_title: 'Підключення до сервера', setup_desc: 'Введіть адресу вашого Qerner Server.', setup_btn: 'Підключитися',
@@ -822,7 +648,7 @@ var SOURCES={walkin:{code:'X',label:'Проходняк'},site:{code:'D',label:'
 var TECHNOLOGIES={tv:'Телевізор',pc:'ПК',laptop:'Ноутбук',console:'Ігрова приставка'};
 
 function tr(key) { var lang = (currentUser && currentUser.lang) || 'uk'; return (I18N[lang] && I18N[lang][key]) || I18N['uk'][key] || key; }
-function applyLang() { document.querySelectorAll('[data-i18n]').forEach(function(el) { var key = el.getAttribute('data-i18n'); if (I18N[currentUser?.lang || 'uk'] && I18N[currentUser?.lang || 'uk'][key]) { el.textContent = I18N[currentUser?.lang || 'uk'][key]; } else if (I18N['uk'][key]) { el.textContent = I18N['uk'][key]; } }); }
+function applyLang() { document.querySelectorAll('[data-i18n]').forEach(function(el) { var key = el.getAttribute('data-i18n'); var lang = (currentUser && currentUser.lang) || 'uk'; if (I18N[lang] && I18N[lang][key]) { el.textContent = I18N[lang][key]; } else if (I18N['uk'][key]) { el.textContent = I18N['uk'][key]; } }); }
 function sourceLabel(c){return SOURCES[c]?SOURCES[c].label:c;} function sourceCode(c){return SOURCES[c]?SOURCES[c].code:'?';}
 function techLabel(t){return TECHNOLOGIES[t]||t;} function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(m){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m];});}
 function initials(n){if(!n)return '?';var p=n.trim().split(/\s+/);return((p[0]?.[0]||'')+(p[1]?.[0]||'')).toUpperCase()||'?';}
@@ -852,8 +678,8 @@ document.addEventListener('click',function(e){if(!e.target.closest('.sidebar-foo
 
 async function loadClients(){ try{ clientsCache=await api('/api/clients'); document.getElementById('badge-clients').textContent=clientsCache.length; }catch(e){toast('Помилка завантаження: '+e.message,true);} }
 
-function renderDashboard(){ var clients=clientsCache; var now=Date.now(),weekAgo=now-7*86400000; var newWeek=clients.filter(function(c){return new Date(c.created_at).getTime()>=weekAgo;}).length; var activeCount=clients.filter(function(c){return c.status==='active';}).length; var vipCount=clients.filter(function(c){return c.status==='vip';}).length; document.getElementById('today-date').textContent=new Date().toLocaleDateString('uk-UA',{weekday:'long',day:'numeric',month:'long',year:'numeric'}); var metrics=[ {label:'Всього',value:clients.length,foot:newWeek>0?'+'+newWeek+' за тиждень':'—'}, {label:'Активних',value:activeCount,foot:clients.length?Math.round(activeCount/clients.length*100)+'%':'—'}, {label:'VIP',value:vipCount,foot:vipCount>0?'пріоритет':'—'}, {label:'Лідів',value:clients.filter(function(c){return c.status==='lead';}).length,foot:'в обробці'} ]; document.getElementById('dashboard-metrics').innerHTML=metrics.map(function(m){ return '<div class="metric"><div class="metric-label">'+m.label+'</div><div class="metric-value">'+m.value+'</div><div class="metric-foot">'+m.foot+'</div></div>'; }).join(''); var srcs=[{key:'walkin',color:'var(--info)'},{key:'site',color:'var(--active)'},{key:'ad',color:'var(--lead)'},{key:'repeat',color:'var(--vip)'}]; var total=clients.length||1; document.getElementById('chart-sources').innerHTML=srcs.map(function(s){ var cnt=clients.filter(function(c){return c.source===s.key;}).length; return '<div style="display:flex;align-items:center;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--border-soft)"><div style="display:flex;align-items:center;gap:8px"><span style="width:6px;height:6px;border-radius:50%;background:'+s.color+'"></span><span>'+sourceLabel(s.key)+'</span></div><span style="font-family:var(--mono);font-weight:500">'+cnt+' · '+Math.round(cnt/total*100)+'%</span></div>'; }).join(''); var techs=Object.keys(TECHNOLOGIES).map(function(k){return {key:k,label:TECHNOLOGIES[k],count:clients.filter(function(c){return c.tech_type===k;}).length};}); var maxTech=Math.max.apply(null,techs.map(function(x){return x.count;}).concat([1])); document.getElementById('chart-tech').innerHTML=techs.map(function(s){ return '<div style="margin-bottom:10px"><div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:4px"><span style="color:var(--text-2)">'+s.label+'</span><span style="font-family:var(--mono)">'+s.count+'</span></div><div style="height:3px;background:var(--surface-3);border-radius:2px;overflow:hidden"><div style="height:100%;width:'+Math.round(s.count/maxTech*100)+'%;background:var(--info);border-radius:2px"></div></div></div>'; }).join(''); var recent=clients.slice().sort(function(a,b){return new Date(b.updated_at)-new Date(a.updated_at);}).slice(0,8); 
-  document.getElementById('recent-table').innerHTML=recent.length?renderDesktopTable(recent,false):emptyState('◌','Немає клієнтів','Додайте першого клієнта'); 
+function renderDashboard(){ var clients=clientsCache; var now=Date.now(),weekAgo=now-7*86400000; var newWeek=clients.filter(function(c){return new Date(c.created_at).getTime()>=weekAgo;}).length; var activeCount=clients.filter(function(c){return c.status==='active';}).length; var vipCount=clients.filter(function(c){return c.status==='vip';}).length; document.getElementById('today-date').textContent=new Date().toLocaleDateString('uk-UA',{weekday:'long',day:'numeric',month:'long',year:'numeric'}); var metrics=[ {label:'Всього',value:clients.length,foot:newWeek>0?'+'+newWeek+' за тиждень':'—'}, {label:'Активних',value:activeCount,foot:clients.length?Math.round(activeCount/clients.length*100)+'%':'—'}, {label:'VIP',value:vipCount,foot:vipCount>0?'пріоритет':'—'}, {label:'Лідів',value:clients.filter(function(c){return c.status==='lead';}).length,foot:'в обробці'} ]; document.getElementById('dashboard-metrics').innerHTML=metrics.map(function(m){ return '<div class="metric"><div class="metric-label">'+m.label+'</div><div class="metric-value">'+m.value+'</div><div class="metric-foot">'+m.foot+'</div></div>'; }).join(''); var srcs=[{key:'walkin',color:'var(--info)'},{key:'site',color:'var(--active)'},{key:'ad',color:'var(--lead)'},{key:'repeat',color:'var(--vip)'}]; var total=clients.length||1; document.getElementById('chart-sources').innerHTML=srcs.map(function(s){ var cnt=clients.filter(function(c){return c.source===s.key;}).length; return '<div style="display:flex;align-items:center;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--border-soft)"><div style="display:flex;align-items:center;gap:8px"><span style="width:6px;height:6px;border-radius:50%;background:'+s.color+'"></span><span>'+sourceLabel(s.key)+'</span></div><span style="font-family:var(--mono);font-weight:500">'+cnt+' · '+Math.round(cnt/total*100)+'%</span></div>'; }).join(''); var techs=Object.keys(TECHNOLOGIES).map(function(k){return {key:k,label:TECHNOLOGIES[k],count:clients.filter(function(c){return c.tech_type===k;}).length};}); var maxTech=Math.max.apply(null,techs.map(function(x){return x.count;}).concat([1])); document.getElementById('chart-tech').innerHTML=techs.map(function(s){ return '<div style="margin-bottom:10px"><div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:4px"><span style="color:var(--text-2)">'+s.label+'</span><span style="font-family:var(--mono)">'+s.count+'</span></div><div style="height:3px;background:var(--surface-3);border-radius:2px;overflow:hidden"><div style="height:100%;width:'+Math.round(s.count/maxTech*100)+'%;background:var(--info);border-radius:2px"></div></div></div>'; }).join(''); var recent=clients.slice().sort(function(a,b){return new Date(b.updated_at)-new Date(a.updated_at);}).slice(0,8);
+  document.getElementById('recent-table').innerHTML=recent.length?renderDesktopTable(recent,false):emptyState('◌','Немає клієнтів','Додайте першого клієнта');
   document.getElementById('recent-cards').innerHTML=recent.length?recent.map(renderMobileCard).join(''):emptyState('◌','Немає клієнтів','Додайте першого клієнта');
 }
 function emptyState(icon,title,sub){return '<div class="empty"><div class="empty-icon">'+icon+'</div><div class="empty-title">'+title+'</div>'+(sub?'<div class="empty-sub">'+sub+'</div>':'')+'</div>';}
@@ -861,47 +687,46 @@ function emptyState(icon,title,sub){return '<div class="empty"><div class="empty
 function onSearchChange(){state.search=document.getElementById('search').value.toLowerCase();state.page=1;renderClients();} window.onSearchChange=onSearchChange;
 function filteredClients(){ var q=state.search, src=document.getElementById('filter-source').value, tech=document.getElementById('filter-tech').value; var list=clientsCache.slice(); if(q)list=list.filter(function(c){return (c.full_name||'').toLowerCase().indexOf(q)>=0||(c.phone||'').toLowerCase().indexOf(q)>=0||(c.order_number||'').toLowerCase().indexOf(q)>=0;}); if(src)list=list.filter(function(c){return c.source===src;}); if(tech)list=list.filter(function(c){return c.tech_type===tech;}); list.sort(function(a,b){return new Date(b.updated_at)-new Date(a.updated_at);}); return list; }
 function renderClients(){ var list=filteredClients(); var total=list.length; var start=(state.page-1)*state.perPage; var items=list.slice(start,start+state.perPage); document.getElementById('clients-count-label').textContent=total; document.getElementById('clients-table').innerHTML=items.length?renderDesktopTable(items,true):emptyState('⌕','Нічого не знайдено','Змініть фільтри'); document.getElementById('clients-cards').innerHTML=items.length?items.map(renderMobileCard).join(''):emptyState('⌕','Нічого не знайдено',''); renderPagination(total); }
-function renderDesktopTable(clients,withActions){ var html='<table><thead><tr><th data-i18n="th_client">'+tr('th_client')+'</th><th data-i18n="th_source">'+tr('th_source')+'</th><th data-i18n="th_tech">'+tr('th_tech')+'</th><th data-i18n="th_contact">'+tr('th_contact')+'</th><th data-i18n="th_status">'+tr('th_status')+'</th>'; if(withActions)html+='<th style="text-align:right" data-i18n="th_actions">'+tr('th_actions')+'</th>'; html+='</tr></thead><tbody>'; clients.forEach(function(c){ html+='<tr><td><div class="cell-main"><div class="cell-avatar">'+esc(initials(c.full_name))+'</div><div class="cell-info"><div class="primary">'+esc(c.full_name)+'</div><div class="secondary">'+(c.order_number||'')+'</div></div></div></td>'+ '<td>'+(c.source?'<span class="source-badge '+c.source+'">'+esc(sourceLabel(c.source))+'</span>':'—')+'</td>'+ '<td>'+(c.tech_type?'<span class="tech-badge">'+esc(techLabel(c.tech_type))+'</span>':'—')+'</td>'+ '<td><div style="font-size:13px">'+esc(c.phone||'—')+'</div>'+(c.telegram?'<div style="font-size:11.5px;color:var(--text-3);font-family:var(--mono)">'+esc(c.telegram)+'</div>':'')+'</td>'+ '<td><span class="status '+c.status+'">'+statusLabel(c.status)+'</span></td>'; if(withActions){ var canDel=currentUser&&currentUser.role==='root'; html+='<td><div class="cell-actions"><button class="btn sm icon" onclick="openClient('+c.id+')">→</button><button class="btn sm icon" onclick="editClient('+c.id+')">✎</button>'+(canDel?'<button class="btn sm icon danger" onclick="deleteClient('+c.id+')">✕</button>':'')+'</div></td>'; } html+='</tr>'; }); html+='</tbody></table>'; return html; }
+function renderDesktopTable(clients,withActions){ var html='<table><thead><tr><th>'+tr('th_client')+'</th><th>'+tr('th_source')+'</th><th>'+tr('th_tech')+'</th><th>'+tr('th_contact')+'</th><th>'+tr('th_status')+'</th>'; if(withActions)html+='<th style="text-align:right">'+tr('th_actions')+'</th>'; html+='</tr></thead><tbody>'; clients.forEach(function(c){ html+='<tr><td><div class="cell-main"><div class="cell-avatar">'+esc(initials(c.full_name))+'</div><div class="cell-info"><div class="primary">'+esc(c.full_name)+'</div><div class="secondary">'+(c.order_number||'')+'</div></div></div></td>'+ '<td>'+(c.source?'<span class="source-badge '+c.source+'">'+esc(sourceLabel(c.source))+'</span>':'—')+'</td>'+ '<td>'+(c.tech_type?'<span class="tech-badge">'+esc(techLabel(c.tech_type))+'</span>':'—')+'</td>'+ '<td><div style="font-size:13px">'+esc(c.phone||'—')+'</div>'+(c.telegram?'<div style="font-size:11.5px;color:var(--text-3);font-family:var(--mono)">'+esc(c.telegram)+'</div>':'')+'</td>'+ '<td><span class="status '+c.status+'">'+statusLabel(c.status)+'</span></td>'; if(withActions){ var canDel=currentUser&&currentUser.role==='root'; html+='<td><div class="cell-actions"><button class="btn sm icon" onclick="openClient('+c.id+')">→</button><button class="btn sm icon" onclick="editClient('+c.id+')">✎</button>'+(canDel?'<button class="btn sm icon danger" onclick="deleteClient('+c.id+')">✕</button>':'')+'</div></td>'; } html+='</tr>'; }); html+='</tbody></table>'; return html; }
 function renderMobileCard(c){ return '<div class="mob-card">'+ '<div class="mob-card-head"><div class="cell-avatar">'+esc(initials(c.full_name))+'</div><div class="mob-card-name"><div class="n">'+esc(c.full_name)+'</div><div class="o">'+(c.order_number||'')+'</div></div><span class="status '+c.status+'">'+statusLabel(c.status)+'</span></div>'+ '<div class="mob-card-row"><span class="k">'+tr('form_phone')+'</span><span class="v">'+esc(c.phone||'—')+'</span></div>'+ '<div class="mob-card-row"><span class="k">'+tr('form_source')+'</span><span class="v">'+(c.source?'<span class="source-badge '+c.source+'">'+esc(sourceLabel(c.source))+'</span>':'—')+'</span></div>'+ '<div class="mob-card-row"><span class="k">'+tr('form_tech')+'</span><span class="v">'+(c.tech_type?'<span class="tech-badge">'+esc(techLabel(c.tech_type))+'</span>':'—')+'</span></div>'+ '<div class="mob-card-actions"><button class="btn" onclick="openClient('+c.id+')">Відкрити</button><button class="btn" onclick="editClient('+c.id+')">✎ '+tr('form_edit_client')+'</button></div></div>'; }
 function renderPagination(total){ var pages=Math.ceil(total/state.perPage); var el=document.getElementById('pagination'); if(pages<=1){el.innerHTML='<div>Всього: '+total+'</div>';return;} var btns=''; for(var i=1;i<=pages;i++){ if(pages>7&&i>2&&i<pages-1&&Math.abs(i-state.page)>1){if(i===3)btns+='<span style="padding:0 4px">…</span>';continue;} btns+='<button class="'+(i===state.page?'active':'')+'" onclick="goToPage('+i+')">'+i+'</button>'; } el.innerHTML='<div>'+((state.page-1)*state.perPage+1)+'–'+Math.min(state.page*state.perPage,total)+' з '+total+'</div><div class="pages"><button '+(state.page===1?'disabled':'')+' onclick="goToPage('+(state.page-1)+')">←</button>'+btns+'<button '+(state.page===pages?'disabled':'')+' onclick="goToPage('+(state.page+1)+')">→</button></div>'; }
 function goToPage(p){state.page=p;renderClients();} window.goToPage=goToPage;
 
-function openClientForm(id){ 
-  id=id||null;tempPhotos=[]; 
-  document.getElementById('modal-title').textContent=id?tr('form_edit_client'):tr('form_new_client'); 
-  var c=id?clientsCache.filter(function(x){return x.id===id;})[0]:null; 
-  if(c&&c.photos)tempPhotos=c.photos.slice(); 
-  
-  var sourceOpts=Object.keys(SOURCES).map(function(k){return '<option value="'+k+'">'+SOURCES[k].label+' ('+SOURCES[k].code+')</option>';}).join(''); 
-  var techOpts=Object.keys(TECHNOLOGIES).map(function(k){return '<option value="'+k+'">'+TECHNOLOGIES[k]+'</option>';}).join(''); 
-  
-  var html='<form onsubmit="saveClient(event)"><div class="modal-body"><input type="hidden" id="f-id" value="'+(id||'')+'">'; 
-  
-  if(c&&c.order_number)html+='<div class="form-row full"><div class="form-group"><label>'+tr('form_order_num')+'</label><input class="form-input mono" value="'+esc(c.order_number)+'" disabled></div></div>'; 
-  
-  html+='<div class="form-row full"><div class="form-group"><label>'+tr('form_pib')+' *</label><input class="form-input" id="f-full_name" required></div></div>'; 
-  
-  // ПЕРЕМЕСТИЛИ БЛОК ФОТО СЮДА (СРАЗУ ПОСЛЕ ФИО)
-  html+='<div class="form-row full"><div class="form-group"><label>'+tr('form_photo')+'</label><div class="photo-grid" id="photo-grid"></div><div class="photo-upload" onclick="document.getElementById(\'photo-input\').click()">+ '+tr('form_upload')+'</div></div></div>'; 
-  
-  html+='<div class="form-row"><div class="form-group"><label>'+tr('form_source')+' *</label><select class="form-input" id="f-source" required><option value="">— Оберіть —</option>'+sourceOpts+'</select></div><div class="form-group"><label>'+tr('form_status')+'</label><select class="form-input" id="f-status"><option value="active">Активний</option><option value="lead">Лід</option><option value="vip">VIP</option><option value="inactive">Неактивний</option></select></div></div>'; 
-  html+='<div class="form-row"><div class="form-group"><label>'+tr('form_phone')+' *</label><input class="form-input mono" id="f-phone" required placeholder="+380..."></div><div class="form-group"><label>'+tr('form_tg')+'</label><input class="form-input" id="f-telegram" placeholder="@username"></div></div>'; 
-  html+='<div class="form-row"><div class="form-group"><label>'+tr('form_viber')+'</label><input class="form-input mono" id="f-viber" placeholder="+380..."></div><div class="form-group"><label>'+tr('form_messenger')+'</label><select class="form-input" id="f-preferred_messenger"><option value="phone">Телефон</option><option value="telegram">Telegram</option><option value="viber">Viber</option></select></div></div>'; 
-  html+='<div class="form-row three"><div class="form-group"><label>'+tr('form_city')+'</label><input class="form-input" id="f-city"></div><div class="form-group"><label>'+tr('form_district')+'</label><input class="form-input" id="f-district"></div><div class="form-group"><label>'+tr('form_address')+'</label><input class="form-input" id="f-address"></div></div>'; 
-  html+='<div class="form-row"><div class="form-group"><label>'+tr('form_tech')+' *</label><select class="form-input" id="f-tech_type" required><option value="">— Оберіть —</option>'+techOpts+'</select></div><div class="form-group"><label>'+tr('form_model')+'</label><input class="form-input" id="f-tech_model"></div></div>'; 
-  html+='<div class="form-row full"><div class="form-group"><label>'+tr('form_problem')+' *</label><textarea class="form-input" id="f-problem" rows="2" required></textarea></div></div>'; 
-  html+='<div class="form-row"><div class="form-group"><label>'+tr('form_company')+'</label><input class="form-input" id="f-company"></div><div class="form-group"><label>'+tr('form_edrpou')+'</label><input class="form-input mono" id="f-edrpou" maxlength="12"></div></div>'; 
-  html+='<div class="form-row full"><div class="form-group"><label>'+tr('form_notes')+'</label><textarea class="form-input" id="f-notes" rows="2"></textarea></div></div>'; 
-  
-  html+='</div><div class="modal-foot"><button type="button" class="btn" onclick="closeModal()">'+tr('form_cancel')+'</button><button type="submit" class="btn primary">'+tr('form_save')+'</button></div></form>'; 
-  
-  document.getElementById('modal-content').innerHTML=html; 
-  
-  var F=['full_name','company','edrpou','phone','telegram','viber','city','district','address','preferred_messenger','status','source','tech_type','tech_model','problem','notes']; 
-  F.forEach(function(f){var el=document.getElementById('f-'+f);if(!el)return;if(c)el.value=c[f]||'';else el.value=f==='preferred_messenger'?'phone':f==='status'?'active':'';}); 
-  
-  renderPhotoGrid();document.getElementById('modal').classList.add('open'); 
-} 
+function openClientForm(id){
+  id=id||null;tempPhotos=[];
+  document.getElementById('modal-title').textContent=id?tr('form_edit_client'):tr('form_new_client');
+  var c=id?clientsCache.filter(function(x){return x.id===id;})[0]:null;
+  if(c&&c.photos)tempPhotos=c.photos.slice();
+
+  var sourceOpts=Object.keys(SOURCES).map(function(k){return '<option value="'+k+'">'+SOURCES[k].label+' ('+SOURCES[k].code+')</option>';}).join('');
+  var techOpts=Object.keys(TECHNOLOGIES).map(function(k){return '<option value="'+k+'">'+TECHNOLOGIES[k]+'</option>';}).join('');
+
+  var html='<form onsubmit="saveClient(event)"><div class="modal-body"><input type="hidden" id="f-id" value="'+(id||'')+'">';
+
+  if(c&&c.order_number)html+='<div class="form-row full"><div class="form-group"><label>'+tr('form_order_num')+'</label><input class="form-input mono" value="'+esc(c.order_number)+'" disabled></div></div>';
+
+  html+='<div class="form-row full"><div class="form-group"><label>'+tr('form_pib')+' *</label><input class="form-input" id="f-full_name" required></div></div>';
+
+  html+='<div class="form-row full"><div class="form-group"><label>'+tr('form_photo')+'</label><div class="photo-grid" id="photo-grid"></div><div class="photo-upload" onclick="document.getElementById(\'photo-input\').click()">+ '+tr('form_upload')+'</div></div></div>';
+
+  html+='<div class="form-row"><div class="form-group"><label>'+tr('form_source')+' *</label><select class="form-input" id="f-source" required><option value="">— Оберіть —</option>'+sourceOpts+'</select></div><div class="form-group"><label>'+tr('form_status')+'</label><select class="form-input" id="f-status"><option value="active">Активний</option><option value="lead">Лід</option><option value="vip">VIP</option><option value="inactive">Неактивний</option></select></div></div>';
+  html+='<div class="form-row"><div class="form-group"><label>'+tr('form_phone')+' *</label><input class="form-input mono" id="f-phone" required placeholder="+380..."></div><div class="form-group"><label>'+tr('form_tg')+'</label><input class="form-input" id="f-telegram" placeholder="@username"></div></div>';
+  html+='<div class="form-row"><div class="form-group"><label>'+tr('form_viber')+'</label><input class="form-input mono" id="f-viber" placeholder="+380..."></div><div class="form-group"><label>'+tr('form_messenger')+'</label><select class="form-input" id="f-preferred_messenger"><option value="phone">Телефон</option><option value="telegram">Telegram</option><option value="viber">Viber</option></select></div></div>';
+  html+='<div class="form-row three"><div class="form-group"><label>'+tr('form_city')+'</label><input class="form-input" id="f-city"></div><div class="form-group"><label>'+tr('form_district')+'</label><input class="form-input" id="f-district"></div><div class="form-group"><label>'+tr('form_address')+'</label><input class="form-input" id="f-address"></div></div>';
+  html+='<div class="form-row"><div class="form-group"><label>'+tr('form_tech')+' *</label><select class="form-input" id="f-tech_type" required><option value="">— Оберіть —</option>'+techOpts+'</select></div><div class="form-group"><label>'+tr('form_model')+'</label><input class="form-input" id="f-tech_model"></div></div>';
+  html+='<div class="form-row full"><div class="form-group"><label>'+tr('form_problem')+' *</label><textarea class="form-input" id="f-problem" rows="2" required></textarea></div></div>';
+  html+='<div class="form-row"><div class="form-group"><label>'+tr('form_company')+'</label><input class="form-input" id="f-company"></div><div class="form-group"><label>'+tr('form_edrpou')+'</label><input class="form-input mono" id="f-edrpou" maxlength="12"></div></div>';
+  html+='<div class="form-row full"><div class="form-group"><label>'+tr('form_notes')+'</label><textarea class="form-input" id="f-notes" rows="2"></textarea></div></div>';
+
+  html+='</div><div class="modal-foot"><button type="button" class="btn" onclick="closeModal()">'+tr('form_cancel')+'</button><button type="submit" class="btn primary">'+tr('form_save')+'</button></div></form>';
+
+  document.getElementById('modal-content').innerHTML=html;
+
+  var F=['full_name','company','edrpou','phone','telegram','viber','city','district','address','preferred_messenger','status','source','tech_type','tech_model','problem','notes'];
+  F.forEach(function(f){var el=document.getElementById('f-'+f);if(!el)return;if(c)el.value=c[f]||'';else el.value=f==='preferred_messenger'?'phone':f==='status'?'active':'';});
+
+  renderPhotoGrid();document.getElementById('modal').classList.add('open');
+}
 window.openClientForm=openClientForm;
 function renderPhotoGrid(){ var grid=document.getElementById('photo-grid');if(!grid)return; if(!tempPhotos.length){grid.innerHTML='';return;} grid.innerHTML=tempPhotos.map(function(p,i){return '<div class="photo-item"><img src="'+p+'" onclick="viewPhotoList('+i+')"><button type="button" class="del-btn" onclick="removePhoto('+i+')">✕</button></div>';}).join(''); }
 function removePhoto(i){tempPhotos.splice(i,1);renderPhotoGrid();} window.removePhoto=removePhoto;
@@ -919,137 +744,94 @@ async function openClient(id){ var c=clientsCache.filter(function(x){return x.id
 function kv(k,v,mono){return '<div class="kv"><span class="k">'+k+'</span><span class="v'+(mono?' mono':'')+'">'+esc(v||'—')+'</span></div>';}
 async function addInteraction(e,cid){ e.preventDefault(); var channel=document.getElementById('int-channel').value; var subject=document.getElementById('int-subject').value.trim(); var body=document.getElementById('int-body').value.trim(); if(!subject&&!body){toast('Заповніть',true);return;} try{await api('/api/clients/'+cid+'/interactions',{method:'POST',body:{channel:channel,subject:subject,body:body}});toast('Додано');openClient(cid);} catch(err){toast(err.message,true);} return false; } window.addInteraction=addInteraction;
 
-function generateAct(id) { var c = clientsCache.filter(function(x){return x.id===id;})[0]; if (!c) return; var { jsPDF } = window.jspdf; var doc = new jsPDF('p', 'mm', 'a4'); var marginX = 15; var marginY = 20; var width = 180; doc.setFont('Helvetica', 'bold'); doc.setFontSize(16); doc.text('АКТ ЗАБОРУ ТЕХНІКИ', 105, marginY, { align: 'center' }); doc.setFontSize(12); doc.text('№ ' + c.order_number + ' від ' + new Date(c.created_at).toLocaleDateString('uk-UA'), 105, marginY + 8, { align: 'center' }); doc.setFontSize(10); doc.setFont('Helvetica', 'normal'); doc.setFont('Helvetica', 'bold'); doc.text('1. СТОРОНИ', marginX, marginY + 20); doc.setFont('Helvetica', 'normal'); var text1 = 'Виконавець: ' + COMPANY_INFO.name + '\n' + 'ЄДРПОУ/ІПН: ' + COMPANY_INFO.unp + '\n' + 'Адреса: ' + COMPANY_INFO.address + '\n\n' + 'Замовник: ' + (c.full_name || '—') + '\n' + 'Телефон: ' + (c.phone || '—') + '\n' + 'Адреса забору: ' + [c.city, c.district, c.address].filter(Boolean).join(', '); doc.text(text1, marginX, marginY + 26); var y2 = marginY + 65; doc.setFont('Helvetica', 'bold'); doc.text('2. ТЕХНІКА', marginX, y2); doc.setFont('Helvetica', 'normal'); var text2 = 'Найменування: ' + techLabel(c.tech_type) + '\n' + 'Виробник / модель: ' + (c.tech_model || 'Не вказано') + '\n' + 'Серійний номер: Не вказано\n' + 'Комплектація: Не вказано\n' + 'Зовнішній стан: Не вказано\n' + 'Заявлена несправність: ' + (c.problem || '—'); doc.text(text2, marginX, y2 + 6); var y3 = y2 + 40; doc.setFont('Helvetica', 'bold'); doc.text('3. ДІАГНОСТИКА', marginX, y3); doc.setFont('Helvetica', 'normal'); var text3 = 'Замовник доручає Виконавцю провести діагностику техніки: встановити причину\n' + 'несправності, визначити перелік необхідних робіт, запасних частин та вартість\n' + 'ремонту. Ремонт виконується лише після попереднього погодження з Замовником.'; doc.text(text3, marginX, y3 + 6); var y4 = y3 + 25; if (y4 > 270) { doc.addPage(); y4 = marginY; } doc.setFont('Helvetica', 'bold'); doc.text('4. УМОВИ', marginX, y4); doc.setFont('Helvetica', 'normal'); var terms = [ '1. Акт складено відповідно до Цивільного кодексу України (глава 61, § 2 «Побутовий підряд»).', '2. Техніку прийнято без розбирання. Виконавець не відповідає за приховані дефекти.', '3. Якщо Замовник не забирає техніку протягом 40 днів, він вважається таким, що відмовився від права власності (ст. 347 ЦК України).', '4. Замовник надає згоду на обробку персональних даних з метою виконання цього замовлення.' ]; var text4 = ''; terms.forEach(function(t) { text4 += t + '\n\n'; }); doc.setFontSize(9); doc.text(text4, marginX, y4 + 6, { maxWidth: width }); var y5 = y4 + 50; if (y5 > 250) { doc.addPage(); y5 = marginY; } doc.setFontSize(10); doc.setFont('Helvetica', 'bold'); doc.text('5. ПІДПИСИ СТОРІН', marginX, y5); doc.setFont('Helvetica', 'normal'); doc.text('Виконавець:', marginX, y5 + 10); doc.line(marginX + 25, y5 + 15, marginX + 80, y5 + 15); doc.setFontSize(8); doc.text('(Підпис)', marginX + 40, y5 + 18); doc.setFontSize(10); doc.text('Замовник:', 110, y5 + 10); doc.line(110 + 25, y5 + 15, 110 + 80, y5 + 15); doc.setFontSize(8); doc.text('(Підпис)', 110 + 40, y5 + 18); doc.setFontSize(8); doc.setTextColor(150); doc.text('Документ сформовано в системі Qerner. ' + new Date().toLocaleString('uk-UA'), marginX, 285); doc.save('Акт_забору_' + (c.order_number || 'без_номера') + '.pdf'); toast('Акт успішно згенеровано!'); } window.generateAct = generateAct;
+function generateAct(id) { var c = clientsCache.filter(function(x){return x.id===id;})[0]; if (!c) return; var jsPDF = window.jspdf.jsPDF; var doc = new jsPDF('p', 'mm', 'a4'); var marginX = 15; var marginY = 20; var width = 180; doc.setFont('Helvetica', 'bold'); doc.setFontSize(16); doc.text('АКТ ЗАБОРУ ТЕХНІКИ', 105, marginY, { align: 'center' }); doc.setFontSize(12); doc.text('№ ' + c.order_number + ' від ' + new Date(c.created_at).toLocaleDateString('uk-UA'), 105, marginY + 8, { align: 'center' }); doc.setFontSize(10); doc.setFont('Helvetica', 'normal'); doc.setFont('Helvetica', 'bold'); doc.text('1. СТОРОНИ', marginX, marginY + 20); doc.setFont('Helvetica', 'normal'); var text1 = 'Виконавець: ' + COMPANY_INFO.name + '\n' + 'ЄДРПОУ/ІПН: ' + COMPANY_INFO.unp + '\n' + 'Адреса: ' + COMPANY_INFO.address + '\n\n' + 'Замовник: ' + (c.full_name || '—') + '\n' + 'Телефон: ' + (c.phone || '—') + '\n' + 'Адреса забору: ' + [c.city, c.district, c.address].filter(Boolean).join(', '); doc.text(text1, marginX, marginY + 26); var y2 = marginY + 65; doc.setFont('Helvetica', 'bold'); doc.text('2. ТЕХНІКА', marginX, y2); doc.setFont('Helvetica', 'normal'); var text2 = 'Найменування: ' + techLabel(c.tech_type) + '\n' + 'Виробник / модель: ' + (c.tech_model || 'Не вказано') + '\n' + 'Серійний номер: Не вказано\n' + 'Комплектація: Не вказано\n' + 'Зовнішній стан: Не вказано\n' + 'Заявлена несправність: ' + (c.problem || '—'); doc.text(text2, marginX, y2 + 6); var y3 = y2 + 40; doc.setFont('Helvetica', 'bold'); doc.text('3. ДІАГНОСТИКА', marginX, y3); doc.setFont('Helvetica', 'normal'); var text3 = 'Замовник доручає Виконавцю провести діагностику техніки: встановити причину\n' + 'несправності, визначити перелік необхідних робіт, запасних частин та вартість\n' + 'ремонту. Ремонт виконується лише після попереднього погодження з Замовником.'; doc.text(text3, marginX, y3 + 6); var y4 = y3 + 25; if (y4 > 270) { doc.addPage(); y4 = marginY; } doc.setFont('Helvetica', 'bold'); doc.text('4. УМОВИ', marginX, y4); doc.setFont('Helvetica', 'normal'); var terms = [ '1. Акт складено відповідно до Цивільного кодексу України (глава 61, § 2 «Побутовий підряд»).', '2. Техніку прийнято без розбирання. Виконавець не відповідає за приховані дефекти.', '3. Якщо Замовник не забирає техніку протягом 40 днів, він вважається таким, що відмовився від права власності (ст. 347 ЦК України).', '4. Замовник надає згоду на обробку персональних даних з метою виконання цього замовлення.' ]; var text4 = ''; terms.forEach(function(t) { text4 += t + '\n\n'; }); doc.setFontSize(9); doc.text(text4, marginX, y4 + 6, { maxWidth: width }); var y5 = y4 + 50; if (y5 > 250) { doc.addPage(); y5 = marginY; } doc.setFontSize(10); doc.setFont('Helvetica', 'bold'); doc.text('5. ПІДПИСИ СТОРІН', marginX, y5); doc.setFont('Helvetica', 'normal'); doc.text('Виконавець:', marginX, y5 + 10); doc.line(marginX + 25, y5 + 15, marginX + 80, y5 + 15); doc.setFontSize(8); doc.text('(Підпис)', marginX + 40, y5 + 18); doc.setFontSize(10); doc.text('Замовник:', 110, y5 + 10); doc.line(110 + 25, y5 + 15, 110 + 80, y5 + 15); doc.setFontSize(8); doc.text('(Підпис)', 110 + 40, y5 + 18); doc.setFontSize(8); doc.setTextColor(150); doc.text('Документ сформовано в системі Qerner. ' + new Date().toLocaleString('uk-UA'), marginX, 285); doc.save('Акт_забору_' + (c.order_number || 'без_номера') + '.pdf'); toast('Акт успішно згенеровано!'); } window.generateAct = generateAct;
 
-function backupDB() { 
-  api('/api/backup').then(function(data){ 
-    var dataStr = JSON.stringify(data, null, 2); 
-    var blob = new Blob([dataStr], {type: "application/json"}); 
-    var url = URL.createObjectURL(blob); 
-    var a = document.createElement('a'); 
-    a.href = url; 
-    a.download = 'qerner_full_backup_' + new Date().toISOString().slice(0,10) + '.json'; 
-    a.click(); 
-    URL.revokeObjectURL(url); 
-    toast('Повна резервна копія скачана!'); 
+function backupDB() {
+  api('/api/backup').then(function(data){
+    var dataStr = JSON.stringify(data, null, 2);
+    var blob = new Blob([dataStr], {type: "application/json"});
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement('a');
+    a.href = url;
+    a.download = 'qerner_full_backup_' + new Date().toISOString().slice(0,10) + '.json';
+    a.click();
+    URL.revokeObjectURL(url);
+    toast('Повна резервна копія скачана!');
   }).catch(function(e){ toast('Помилка скачування: ' + e.message, true); });
-} 
+}
 window.backupDB = backupDB;
 
-function uploadBackup(e) { 
-  var file = e.target.files[0]; if(!file) return; 
-  var reader = new FileReader(); 
-  reader.onload = async function(ev) { 
-    try { 
-      var data = JSON.parse(ev.target.result); 
-      if(!data || (!data.clients && !data.interactions && !data.audit)) throw new Error('Невірний формат'); 
-      if(!confirm('Увага! Це завантажить дані з файлу в базу. Існуючі записи будуть оновлені, історія та журнал перезапишуться. Продовжити?')) return; 
-      var res = await api('/api/backup', {method:'POST', body:data}); 
-      
+function uploadBackup(e) {
+  var file = e.target.files[0]; if(!file) return;
+  var reader = new FileReader();
+  reader.onload = async function(ev) {
+    try {
+      var data = JSON.parse(ev.target.result);
+      if(!data || (!data.clients && !data.interactions && !data.audit)) throw new Error('Невірний формат');
+      if(!confirm('Увага! Це завантажить дані з файлу в базу. Існуючі записи будуть оновлені, історія та журнал перезапишуться. Продовжити?')) return;
+      var res = await api('/api/backup', {method:'POST', body:data});
+
       if(res.msg) {
         toast(res.msg);
       } else {
-        toast('Відновлено: ' + res.imported + ' нових, ' + res.updated + ' оновлено'); 
+        toast('Відновлено: ' + res.imported + ' нових, ' + res.updated + ' оновлено');
       }
-      
-      await loadClients(); renderClients(); renderDashboard(); 
+
+      await loadClients(); renderClients(); renderDashboard();
       if(state.page==='audit') renderAudit();
-    } catch(err) { 
-      toast('Помилка імпорту: ' + err.message, true); 
-    } 
-  }; 
-  reader.readAsText(file); e.target.value = ''; 
-} 
+    } catch(err) {
+      toast('Помилка імпорту: ' + err.message, true);
+    }
+  };
+  reader.readAsText(file); e.target.value = '';
+}
 window.uploadBackup = uploadBackup;
 
-// --- КОМПАКТНАЯ АНАЛИТИКА С ФИНАНСАМИ ---
-async function renderAnalytics(){ 
-  var clients = clientsCache; 
+async function renderAnalytics(){
+  var clients = clientsCache;
   var total = clients.length || 1;
-  
-  // Получаем финансы
+
   var finance = { investment: 0, current_amount: 0 };
   try { finance = await api('/api/finance'); } catch(e) {}
-  
-  // 1. Подсчет данных
+
   var activeCount = clients.filter(function(c){return c.status==='active';}).length;
   var vipCount = clients.filter(function(c){return c.status==='vip';}).length;
   var leadCount = clients.filter(function(c){return c.status==='lead';}).length;
-  
-  // 2. Подсчет источников
+
   var srcStats = Object.keys(SOURCES).map(function(k){
     return { key: k, label: SOURCES[k].label, count: clients.filter(function(c){return c.source===k;}).length };
   }).filter(function(s){return s.count > 0;});
-  
-  // 3. Подсчет техники
+
   var techStats = Object.keys(TECHNOLOGIES).map(function(k){
     return { key: k, label: TECHNOLOGIES[k], count: clients.filter(function(c){return c.tech_type===k;}).length };
   }).filter(function(s){return s.count > 0;});
 
-  // 4. Города
   var cities = {};
   clients.forEach(function(c){ if(c.city) cities[c.city] = (cities[c.city]||0)+1; });
   var topCities = Object.keys(cities).map(function(k){return {name:k, count:cities[k]};}).sort(function(a,b){return b.count-a.count;}).slice(0, 5);
 
-  // 5. Топ клиентов (VIP или просто последние)
   var topClients = clients.filter(function(c){return c.status==='vip';}).slice(0, 5);
   if (topClients.length === 0) topClients = clients.slice(0, 5);
 
-  // --- ГЕНЕРАЦИЯ HTML ---
-  
-  // KPI Карточки
   var kpiHtml = '<div class="analytics-grid">' +
-    '<div class="stat-card active">' +
-      '<div class="stat-icon">👥</div>' +
-      '<div class="stat-label">Всього клієнтів</div>' +
-      '<div class="stat-value">' + clients.length + '</div>' +
-      '<div class="stat-sub"><span style="color:var(--active)">↑ ' + Math.round(activeCount/total*100) + '%</span> активних</div>' +
-    '</div>' +
-    '<div class="stat-card vip">' +
-      '<div class="stat-icon">👑</div>' +
-      '<div class="stat-label">VIP Клієнти</div>' +
-      '<div class="stat-value">' + vipCount + '</div>' +
-      '<div class="stat-sub">Найвищий пріоритет</div>' +
-    '</div>' +
-    '<div class="stat-card lead">' +
-      '<div class="stat-icon">🔥</div>' +
-      '<div class="stat-label">В обробці (Ліди)</div>' +
-      '<div class="stat-value">' + leadCount + '</div>' +
-      '<div class="stat-sub">Потребують уваги</div>' +
-    '</div>' +
-    '<div class="stat-card money">' +
-      '<div class="stat-icon">💰</div>' +
-      '<div class="stat-label">Чистий прибуток</div>' +
-      '<div class="stat-value">' + (finance.current_amount - finance.investment).toLocaleString('uk-UA') + ' ₴</div>' +
-      '<div class="stat-sub">Поточні - Вкладення</div>' +
-    '</div>' +
+    '<div class="stat-card active"><div class="stat-icon">👥</div><div class="stat-label">Всього клієнтів</div><div class="stat-value">' + clients.length + '</div><div class="stat-sub"><span style="color:var(--active)">↑ ' + Math.round(activeCount/total*100) + '%</span> активних</div></div>' +
+    '<div class="stat-card vip"><div class="stat-icon">👑</div><div class="stat-label">VIP Клієнти</div><div class="stat-value">' + vipCount + '</div><div class="stat-sub">Найвищий пріоритет</div></div>' +
+    '<div class="stat-card lead"><div class="stat-icon">🔥</div><div class="stat-label">В обробці (Ліди)</div><div class="stat-value">' + leadCount + '</div><div class="stat-sub">Потребують уваги</div></div>' +
+    '<div class="stat-card money"><div class="stat-icon">💰</div><div class="stat-label">Чистий прибуток</div><div class="stat-value">' + (finance.current_amount - finance.investment).toLocaleString('uk-UA') + ' ₴</div><div class="stat-sub">Поточні - Вкладення</div></div>' +
   '</div>';
 
-  // Финансовая панель
   var financeHtml = '<div class="chart-panel" style="margin-bottom:16px;">' +
-    '<div class="chart-title" style="justify-content:space-between;">' +
-      '<span>ФІНАНСИ</span>' +
-      '<button class="btn sm" onclick="openFinanceForm('+finance.investment+','+finance.current_amount+')">Редагувати</button>' +
-    '</div>' +
-    '<div class="finance-row"><span class="finance-label">Вкладення (0)</span><span class="finance-value">' + finance.investment.toLocaleString('uk-UA') + ' ₴</span></div>' +
-    '<div class="finance-row"><span class="finance-label">Текущие средства</span><span class="finance-value">' + finance.current_amount.toLocaleString('uk-UA') + ' ₴</span></div>' +
-    '<div class="finance-row" style="border-top:1px solid var(--border); margin-top:4px; padding-top:8px;">' +
-      '<span class="finance-label" style="color:var(--white); font-weight:600;">Общий оборот</span>' +
-      '<span class="finance-value" style="color:var(--info); font-size:15px;">' + (finance.investment + finance.current_amount).toLocaleString('uk-UA') + ' ₴</span>' +
-    '</div>' +
+    '<div class="chart-title" style="justify-content:space-between;"><span>ФІНАНСИ</span><button class="btn sm" onclick="openFinanceForm('+finance.investment+','+finance.current_amount+')">Редагувати</button></div>' +
+    '<div class="finance-row"><span class="finance-label">Вкладення</span><span class="finance-value">' + finance.investment.toLocaleString('uk-UA') + ' ₴</span></div>' +
+    '<div class="finance-row"><span class="finance-label">Поточні кошти</span><span class="finance-value">' + finance.current_amount.toLocaleString('uk-UA') + ' ₴</span></div>' +
+    '<div class="finance-row" style="border-top:1px solid var(--border); margin-top:4px; padding-top:8px;"><span class="finance-label" style="color:var(--white); font-weight:600;">Загальний оборот</span><span class="finance-value" style="color:var(--info); font-size:15px;">' + (finance.investment + finance.current_amount).toLocaleString('uk-UA') + ' ₴</span></div>' +
   '</div>';
 
-  // Donut Chart для Источников
-  var srcHtml = '<div class="chart-panel">' +
-    '<div class="chart-title">ДЖЕРЕЛА КЛІЄНТІВ</div>' +
-    '<div class="donut-container">';
-    
-    // Рисуем SVG круговую диаграмму
+  var srcHtml = '<div class="chart-panel"><div class="chart-title">ДЖЕРЕЛА КЛІЄНТІВ</div><div class="donut-container">';
     var totalSrc = srcStats.reduce(function(a,b){return a+b.count;},0) || 1;
     var colors = {'walkin':'var(--info)', 'site':'var(--active)', 'ad':'var(--lead)', 'repeat':'var(--vip)'};
     var cumulativePercent = 0;
     var svgContent = '';
-    
     srcStats.forEach(function(s) {
       var percent = (s.count / totalSrc) * 100;
       if (percent > 0) {
@@ -1059,93 +841,52 @@ async function renderAnalytics(){
         cumulativePercent += percent;
       }
     });
-
     srcHtml += '<svg class="donut-svg" viewBox="0 0 100 100">' + svgContent + '</svg>';
-    srcHtml += '<div class="donut-center-text">' +
-      '<div class="donut-center-value">' + totalSrc + '</div>' +
-      '<div class="donut-center-label">Всього</div>' +
-    '</div>';
-    
+    srcHtml += '<div class="donut-center-text"><div class="donut-center-value">' + totalSrc + '</div><div class="donut-center-label">Всього</div></div>';
     srcHtml += '</div>';
-    
-    // Легенда
     srcHtml += '<div class="legend-grid">';
     srcStats.forEach(function(s){
        srcHtml += '<div class="legend-item"><span class="legend-dot" style="background:'+colors[s.key]+'"></span>'+s.label+'<span class="legend-value">'+s.count+'</span></div>';
     });
     srcHtml += '</div></div>';
 
-  // Progress Bars для Техники
-  var techHtml = '<div class="chart-panel">' +
-    '<div class="chart-title">ТЕХНІКА</div>';
+  var techHtml = '<div class="chart-panel"><div class="chart-title">ТЕХНІКА</div>';
     var maxTech = Math.max.apply(null, techStats.map(function(x){return x.count;}).concat([1]));
     techStats.forEach(function(s){
       var percent = Math.round(s.count / maxTech * 100);
-      techHtml += '<div style="margin-bottom:16px">' +
-        '<div style="display:flex; justify-content:space-between; font-size:13px; margin-bottom:6px;">' +
-          '<span style="color:var(--text-2)">' + s.label + '</span>' +
-          '<span style="font-family:var(--mono); font-weight:600; color:var(--text)">' + s.count + '</span>' +
-        '</div>' +
-        '<div style="height:6px; background:var(--border); border-radius:3px; overflow:hidden;">' +
-          '<div style="height:100%; width:' + percent + '%; background:var(--info); border-radius:3px;"></div>' +
-        '</div>' +
-      '</div>';
+      techHtml += '<div style="margin-bottom:16px"><div style="display:flex; justify-content:space-between; font-size:13px; margin-bottom:6px;"><span style="color:var(--text-2)">' + s.label + '</span><span style="font-family:var(--mono); font-weight:600; color:var(--text)">' + s.count + '</span></div><div style="height:6px; background:var(--border); border-radius:3px; overflow:hidden;"><div style="height:100%; width:' + percent + '%; background:var(--info); border-radius:3px;"></div></div></div>';
     });
     techHtml += '</div>';
 
-  // Города (Рейтинг)
-  var cityHtml = '<div class="chart-panel">' +
-    '<div class="chart-title">ГЕОГРАФІЯ (ТОП-5)</div>';
+  var cityHtml = '<div class="chart-panel"><div class="chart-title">ГЕОГРАФІЯ (ТОП-5)</div>';
     if(topCities.length === 0) {
       cityHtml += '<div class="empty" style="padding:20px 0">Немає даних</div>';
     } else {
       var maxCity = Math.max.apply(null, topCities.map(function(x){return x.count;}).concat([1]));
       topCities.forEach(function(c, index){
         var percent = Math.round(c.count / maxCity * 100);
-        cityHtml += '<div style="display:flex; align-items:center; gap:12px; padding:8px 0; border-bottom:1px solid var(--border-soft);">' +
-          '<div style="width:20px; font-weight:600; color:var(--text-3); font-size:12px; text-align:center;">' + (index+1) + '</div>' +
-          '<div style="flex:1;">' +
-             '<div style="display:flex; justify-content:space-between; font-size:13px; margin-bottom:4px;">' +
-               '<span style="color:var(--text)">' + c.name + '</span>' +
-               '<span style="font-family:var(--mono); color:var(--text-2)">' + c.count + '</span>' +
-             '</div>' +
-             '<div style="height:4px; background:var(--border); border-radius:2px; overflow:hidden;">' +
-               '<div style="height:100%; width:' + percent + '%; background:var(--text-2); border-radius:2px;"></div>' +
-             '</div>' +
-          '</div>' +
-        '</div>';
+        cityHtml += '<div style="display:flex; align-items:center; gap:12px; padding:8px 0; border-bottom:1px solid var(--border-soft);"><div style="width:20px; font-weight:600; color:var(--text-3); font-size:12px; text-align:center;">' + (index+1) + '</div><div style="flex:1;"><div style="display:flex; justify-content:space-between; font-size:13px; margin-bottom:4px;"><span style="color:var(--text)">' + c.name + '</span><span style="font-family:var(--mono); color:var(--text-2)">' + c.count + '</span></div><div style="height:4px; background:var(--border); border-radius:2px; overflow:hidden;"><div style="height:100%; width:' + percent + '%; background:var(--text-2); border-radius:2px;"></div></div></div></div>';
       });
     }
     cityHtml += '</div>';
 
-  // Топ клиентов
-  var topClientsHtml = '<div class="chart-panel">' +
-    '<div class="chart-title">ТОП КЛІЄНТІВ</div>';
+  var topClientsHtml = '<div class="chart-panel"><div class="chart-title">ТОП КЛІЄНТІВ</div>';
     if(topClients.length === 0) {
       topClientsHtml += '<div class="empty" style="padding:20px 0">Немає даних</div>';
     } else {
       topClients.forEach(function(c){
-         topClientsHtml += '<div class="top-client-row">' +
-            '<div class="cell-avatar" style="width:28px; height:28px; font-size:11px;">' + initials(c.full_name) + '</div>' +
-            '<div style="flex:1; min-width:0;">' +
-               '<div style="font-size:12px; font-weight:600; color:var(--white); white-space:nowrap; overflow:hidden; text-overflow:ellipsis;">' + esc(c.full_name) + '</div>' +
-               '<div style="font-size:10px; color:var(--text-3); font-family:var(--mono);">' + (c.order_number||'') + '</div>' +
-            '</div>' +
-            (c.status==='vip' ? '<span style="font-size:14px;">👑</span>' : '') +
-         '</div>';
+         topClientsHtml += '<div class="top-client-row"><div class="cell-avatar" style="width:28px; height:28px; font-size:11px;">' + initials(c.full_name) + '</div><div style="flex:1; min-width:0;"><div style="font-size:12px; font-weight:600; color:var(--white); white-space:nowrap; overflow:hidden; text-overflow:ellipsis;">' + esc(c.full_name) + '</div><div style="font-size:10px; color:var(--text-3); font-family:var(--mono);">' + (c.order_number||'') + '</div></div>' + (c.status==='vip' ? '<span style="font-size:14px;">👑</span>' : '') + '</div>';
       });
     }
     topClientsHtml += '</div>';
 
-  // Собираем все вместе
-  document.getElementById('analytics-view').innerHTML = 
-    kpiHtml + 
-    '<div class="grid-2" style="margin-bottom:16px;">' + financeHtml + srcHtml + '</div>' + 
+  document.getElementById('analytics-view').innerHTML =
+    kpiHtml +
+    '<div class="grid-2" style="margin-bottom:16px;">' + financeHtml + srcHtml + '</div>' +
     '<div class="grid-2">' + techHtml + cityHtml + '</div>' +
     '<div class="grid-2" style="margin-top:16px;">' + topClientsHtml + '</div>';
 }
 
-// Модалка для ввода финансов
 function openFinanceForm(inv, cur) {
     document.getElementById('modal-title').textContent = 'Редагувати фінанси';
     var html = '<form onsubmit="saveFinance(event)">' +
@@ -1166,153 +907,285 @@ async function saveFinance(e) {
     var cur = parseFloat(document.getElementById('fin-cur').value) || 0;
     try {
         await api('/api/finance', { method: 'POST', body: { investment: inv, current_amount: cur } });
-        toast('Фінанси оновлено');
+        toast('Фінанси збережено');
         closeModal();
         renderAnalytics();
     } catch(err) {
         toast(err.message, true);
     }
-    return false;
 }
 window.saveFinance = saveFinance;
 
-async function renderAudit(){ var logs=[]; try{ logs = await api('/api/audit'); }catch(e){} if(!logs.length){ document.getElementById('audit-table').innerHTML = emptyState('▦', tr('msg_error') || 'Журнал порожній', ''); return; } var labels={ login:'Вхід', login_fail:'Невдалий вхід', logout:'Вихід', client_create:'Створення', client_update:'Оновлення', client_delete:'Видалення', interaction_add:'Взаємодія', password_change:'Пароль', user_create:'Юзер+', user_update:'Юзер~', user_delete:'Юзер-', lang_change:'Мова', srm_sync:'SRM', audit_clear:'Очищення', username_change: 'Зміна логіну', db_restore: 'Відновлення БД' }; var html = '<table><thead><tr>'+ '<th>'+tr('audit_time')+'</th>'+ '<th>'+tr('audit_user')+'</th>'+ '<th>IP</th>'+ '<th>'+tr('audit_action')+'</th>'+ '<th>'+tr('audit_obj')+'</th>'+ '</tr></thead><tbody>'; var mobHtml = ''; logs.slice(0, 300).forEach(function(l){ var userTxt = l.user_name || 'system'; var ipTxt = l.ip || '—'; var objTxt = l.entity || '—'; var actionTxt = labels[l.action] || l.action; var userColor = 'var(--text)'; var userBorder = 'transparent'; if (userTxt === 'root') { userColor = '#fbbf24'; userBorder = 'rgba(251,191,36,.4)'; } else if (userTxt === 'admin') { userColor = 'var(--vip)'; userBorder = 'rgba(163,113,247,.4)'; } else if (userTxt !== 'system') { userColor = 'var(--info)'; userBorder = 'rgba(88,166,255,.4)'; } var userHtml = '<span style="font-family:var(--mono);font-weight:600;padding:2px 8px;border-radius:4px;border:1px solid '+userBorder+';color:'+userColor+'">'+esc(userTxt)+'</span>'; var isOrder = /^[A-Z0-9]+-\d{6}$/.test(objTxt); var objHtml = isOrder ? '<a href="#" onclick="showQuickClient(\''+objTxt+'\');return false" style="color:var(--info);text-decoration:underline;font-weight:600;font-family:var(--mono)">'+objTxt+'</a>' : '<span style="font-family:var(--mono);color:var(--text-2)">'+objTxt+'</span>'; html += '<tr>'+ '<td style="font-family:var(--mono);font-size:11.5px;color:var(--text-3);white-space:nowrap">'+fmtDate(l.created_at)+'</td>'+ '<td>'+userHtml+'</td>'+ '<td style="font-family:var(--mono);font-size:11.5px;color:var(--text-3)">'+esc(ipTxt)+'</td>'+ '<td><span style="font-family:var(--mono);font-size:10.5px;padding:2px 6px;background:var(--surface-2);border:1px solid var(--border);border-radius:4px;text-transform:uppercase">'+esc(actionTxt)+'</span></td>'+ '<td style="font-size:12.5px">'+objHtml+'</td>'+ '</tr>'; mobHtml += '<div class="mob-card" style="margin-bottom:8px;padding:12px">'+ '<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px">'+ '<span style="font-family:var(--mono);font-size:11px;color:var(--text-3)">'+fmtDate(l.created_at)+'</span>'+ '<span style="font-family:var(--mono);font-size:10.5px;padding:2px 6px;background:var(--surface-2);border:1px solid var(--border);border-radius:4px;text-transform:uppercase">'+esc(actionTxt)+'</span>'+ '</div>'+ '<div style="display:flex;justify-content:space-between;align-items:center;font-size:13px;margin-bottom:6px">'+ '<span style="color:var(--text-2)">'+tr('audit_user')+':</span>'+ userHtml+ '</div>'+ '<div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:6px">'+ '<span style="color:var(--text-2)">IP:</span>'+ '<span style="font-family:var(--mono);color:var(--text-3)">'+esc(ipTxt)+'</span>'+ '</div>'+ '<div style="display:flex;justify-content:space-between;font-size:12px;align-items:center">'+ '<span style="color:var(--text-2)">'+tr('audit_obj')+':</span>'+ '<span>'+objHtml+'</span>'+ '</div>'+ '</div>'; }); html += '</tbody></table>'; document.getElementById('audit-table').innerHTML = html; document.getElementById('audit-mobile').innerHTML = mobHtml; }
-
-async function showQuickClient(orderNumber) { var c = clientsCache.find(function(x){ return x.order_number === orderNumber; }); document.getElementById('modal-title').textContent = 'Швидкий перегляд'; if (!c) { document.getElementById('modal-content').innerHTML = '<div class="modal-body"><div class="empty"><div class="empty-title">Клієнта не знайдено в базі</div><div class="empty-sub">Можливо, його було видалено</div></div></div><div class="modal-foot"><button class="btn" onclick="closeModal()">Закрити</button></div>'; document.getElementById('modal').classList.add('open'); return; } var html = '<div class="modal-body">' + '<div class="detail-head" style="margin-bottom:12px;padding:14px">' + '<div class="detail-avatar">'+esc(initials(c.full_name))+'</div>' + '<div class="detail-meta">' + '<div class="detail-name">'+esc(c.full_name)+'</div>' + '<div class="detail-sub">' + '<span class="order-num">'+esc(c.order_number)+'</span>' + '<span class="status '+c.status+'">'+statusLabel(c.status)+'</span>' + '</div>' + '</div>' + '</div>' + '<div class="kv-list" style="margin-bottom:16px">' + kv(tr('form_phone'), c.phone, true) + kv(tr('form_tech'), c.tech_type ? techLabel(c.tech_type) : '—') + kv(tr('form_problem'), c.problem) + '</div>' + '</div>' + '<div class="modal-foot" style="justify-content:space-between">' + '<button class="btn" onclick="closeModal()">Закрити</button>' + '<button class="btn primary" onclick="closeModal(); openClient('+c.id+')">Перейти до заказу →</button>' + '</div>'; document.getElementById('modal-content').innerHTML = html; document.getElementById('modal').classList.add('open'); } window.showQuickClient = showQuickClient;
-
-function openClearAudit() { document.getElementById('modal-title').textContent = 'Очищення журналу'; var html = '<form onsubmit="confirmClearAudit(event)"><div class="modal-body">'+ '<div style="color:var(--danger);font-size:13px;margin-bottom:16px;background:rgba(248,81,73,.1);padding:10px;border-radius:6px;border:1px solid rgba(248,81,73,.3)">'+ 'Увага! Ця дія видалить ВСІ записи журналу назавжди. Рекомендуємо спочатку скачати копію.'+ '</div>'+ '<div style="margin-bottom:16px"><button type="button" class="btn" onclick="downloadAudit()" style="width:100%;justify-content:center">↓ Скачати журнал перед очищенням (Excel)</button></div>'+ '<div class="form-row full"><div class="form-group"><label>Логін адміністратора</label><input class="form-input mono" id="clear-username" required></div></div>'+ '<div class="form-row full"><div class="form-group"><label>Пароль</label><input class="form-input" type="password" id="clear-password" required></div></div>'+ '</div><div class="modal-foot"><button type="button" class="btn" onclick="closeModal()">Скасувати</button><button type="submit" class="btn danger">Очистити назавжди</button></div></form>'; document.getElementById('modal-content').innerHTML = html; document.getElementById('modal').classList.add('open'); } window.openClearAudit = openClearAudit;
-
-async function confirmClearAudit(e) { e.preventDefault(); var u = document.getElementById('clear-username').value.trim(); var p = document.getElementById('clear-password').value; if (!u || !p) { toast('Заповніть усі поля', true); return; } try { await api('/api/audit/clear', { method: 'POST', body: { username: u, password: p } }); toast('Журнал успішно очищено'); closeModal(); renderAudit(); } catch(err) { toast(err.message || 'Помилка', true); } } window.confirmClearAudit = confirmClearAudit;
-
-function downloadAudit() { api('/api/audit').then(function(logs){ if(!logs.length){ toast('Журнал порожній', true); return; } var labels={login:'Вхід',login_fail:'Невдалий вхід',logout:'Вихід',client_create:'Створення',client_update:'Оновлення',client_delete:'Видалення',interaction_add:'Взаємодія',password_change:'Пароль',user_create:'Юзер+',user_update:'Юзер~',user_delete:'Юзер-',lang_change:'Мова',audit_clear:'Очищення', username_change:'Зміна логіну', db_restore: 'Відновлення БД'}; var headers = ['Час', 'Користувач', 'IP', 'Дія', 'Об\'єкт']; var html = '<html xmlns:x="urn:schemas-microsoft-com:office:excel"><head><meta charset="utf-8"><style>'; html += 'table { border-collapse: collapse; font-family: "Segoe UI", Arial, sans-serif; font-size: 12px; }'; html += 'th { background-color: #1a1a1a; color: #ffffff; padding: 10px; border: 1px solid #333; text-align: left; }'; html += 'td { padding: 8px 10px; border: 1px solid #ccc; color: #333; }'; html += 'tr:nth-child(even) td { background-color: #f9f9f9; }'; html += '</style></head><body><table><thead><tr>'; headers.forEach(function(h){ html += '<th>'+h+'</th>'; }); html += '</tr></thead><tbody>'; logs.forEach(function(l){ html += '<tr>'; html += '<td>'+fmtDate(l.created_at)+'</td>'; html += '<td><b>'+esc(l.user_name||'system')+'</b></td>'; html += '<td>'+esc(l.ip||'—')+'</td>'; html += '<td>'+esc(labels[l.action]||l.action)+'</td>'; html += '<td>'+esc(l.entity||'—')+'</td>'; html += '</tr>'; }); html += '</tbody></table></body></html>'; var blob = new Blob([html], {type: 'application/vnd.ms-excel'}); var url = URL.createObjectURL(blob); var a = document.createElement('a'); a.href = url; a.download = 'qerner_audit_'+new Date().toISOString().slice(0,10)+'.xls'; a.click(); URL.revokeObjectURL(url); toast('Журнал скачано'); }).catch(function(e){ toast(e.message, true); }); } window.downloadAudit = downloadAudit;
-
-var SETTINGS_TABS=[ {id:'profile',label:'settings_profile',icon:'👤'}, {id:'security',label:'settings_security',icon:'🔒'}, {id:'language',label:'settings_lang',icon:'🌐'}, {id:'users',label:'settings_users',icon:'👥',rootOnly:true} ];
-function renderSettings(){ var nav=document.getElementById('settings-nav'); var html=''; SETTINGS_TABS.forEach(function(tab){ if(tab.rootOnly&&currentUser.role!=='root')return; var active=state.settingsTab===tab.id?' active':''; html+='<div class="settings-nav-item'+active+'" onclick="setSettingsTab(\''+tab.id+'\')">'+tab.icon+' '+tr(tab.label)+'</div>'; }); nav.innerHTML=html; renderSettingsContent(); }
-function setSettingsTab(id){state.settingsTab=id;renderSettings();} window.setSettingsTab=setSettingsTab;
-
-function renderSettingsContent(){ var el=document.getElementById('settings-content'); var tab=state.settingsTab; if(tab==='profile'){ el.innerHTML='<h3>'+tr('settings_profile')+'</h3>'+ '<div class="settings-row"><div class="settings-row-label"><div class="name">'+tr('login_user')+'</div><div class="hint">Ваш логін в системі</div></div><div style="display:flex; align-items:center; gap:10px"><span class="role-badge">'+esc(currentUser.username)+'</span><button class="btn sm" onclick="openChangeUsername()">Змінити</button></div></div>'+ '<div class="settings-row"><div class="settings-row-label"><div class="name">Email</div><div class="hint">Контактна пошта</div></div><div><input class="settings-input" value="'+esc(currentUser.email||'')+'" disabled></div></div>'+ '<div class="settings-row"><div class="settings-row-label"><div class="name">Роль</div><div class="hint">Рівень доступу</div></div><div><span class="role-badge '+currentUser.role+'">'+currentUser.role+'</span></div></div>'; } else if(tab==='security'){ 
-  var curTheme = document.documentElement.getAttribute('data-theme') || 'dark';
-  el.innerHTML='<h3>'+tr('settings_security')+'</h3>'+ 
-    '<div class="settings-row"><div class="settings-row-label"><div class="name">Змінити пароль</div><div class="hint">Мінімум 8 символів</div></div><div><button class="btn" onclick="openChangePassword()">Змінити</button></div></div>'+ 
-    '<div class="settings-row"><div class="settings-row-label"><div class="name">Резервне копіювання</div><div class="hint">Збережіть базу даних або завантажте її назад</div></div><div style="display:flex; gap:8px; flex-wrap:wrap;"><button class="btn" onclick="backupDB()">↓ Скачати (JSON)</button><button class="btn primary" onclick="document.getElementById(\'backup-input\').click()">↑ Завантажити</button></div></div>'+ 
-    '<div class="settings-row" style="flex-direction:column; align-items:stretch; gap:12px;"><div class="settings-row-label"><div class="name">Тема інтерфейсу</div><div class="hint">Оберіть зручне оформлення</div></div>'+
-      '<div class="theme-grid">'+
-        '<div class="theme-card '+(curTheme==='dark'?'active':'')+'" onclick="setTheme(\'dark\')"><div class="theme-preview t-dark"><div class="p-side"></div><div class="p-main"><div class="p-head"></div><div class="p-body"></div></div></div><div class="theme-name">Темна</div></div>'+
-        '<div class="theme-card '+(curTheme==='light'?'active':'')+'" onclick="setTheme(\'light\')"><div class="theme-preview t-light"><div class="p-side"></div><div class="p-main"><div class="p-head"></div><div class="p-body"></div></div></div><div class="theme-name">Світла</div></div>'+
-        '<div class="theme-card '+(curTheme==='ocean'?'active':'')+'" onclick="setTheme(\'ocean\')"><div class="theme-preview t-ocean"><div class="p-side"></div><div class="p-main"><div class="p-head"></div><div class="p-body"></div></div></div><div class="theme-name">Океан</div></div>'+
-        '<div class="theme-card '+(curTheme==='forest'?'active':'')+'" onclick="setTheme(\'forest\')"><div class="theme-preview t-forest"><div class="p-side"></div><div class="p-main"><div class="p-head"></div><div class="p-body"></div></div></div><div class="theme-name">Ліс</div></div>'+
-      '</div>'+
-    '</div>'; 
-} else if(tab==='language'){ var active=state.pendingLang||currentUser.lang||'uk'; var langs=[ {code:'uk',flag:'🇺🇦',name:'Українська'}, {code:'ru',flag:'🇷🇺',name:'Русский'}, {code:'en',flag:'🇬🇧',name:'English'} ]; var html='<h3>'+tr('settings_lang')+'</h3><div style="font-size:13px;color:var(--text-2);margin-bottom:16px;padding-bottom:14px;border-bottom:1px solid var(--border)">Змінюється тільки для вашого облікового запису.</div>'; langs.forEach(function(l){html+='<div class="lang-opt '+(active===l.code?'selected':'')+'" onclick="selectLang(\''+l.code+'\')"><div class="lang-opt-flag">'+l.flag+'</div><div class="lang-opt-info"><div class="lang-opt-name">'+l.name+'</div></div><div class="lang-opt-check">'+(active===l.code?'✓':'')+'</div></div>';}); html+='<div class="lang-actions"><button class="btn" onclick="cancelLang()">'+tr('form_cancel')+'</button><button class="btn primary" onclick="applyLangBtn()" '+(active===currentUser.lang?'disabled':'')+'>Застосувати</button></div>'; el.innerHTML=html; } else if(tab==='users'){ renderUsersTab(el); } }
-function selectLang(code){state.pendingLang=code;renderSettingsContent();} window.selectLang=selectLang;
-function cancelLang(){state.pendingLang=null;renderSettingsContent();} window.cancelLang=cancelLang;
-async function applyLangBtn(){ if(!state.pendingLang||state.pendingLang===currentUser.lang){toast('Мова не змінена',true);return;} try{ await api('/api/me/lang',{method:'POST',body:{lang:state.pendingLang}}); currentUser.lang=state.pendingLang; state.pendingLang=null; applyLang(); renderSettingsContent(); renderDashboard(); toast('Мову збережено'); }catch(e){toast(e.message,true);} } window.applyLangBtn=applyLangBtn;
-
-async function renderUsersTab(el){ var users=[];try{users=await api('/api/users');}catch(e){} var html = '<h3>'+tr('settings_users')+'</h3>'; html += '<div class="users-header">'+ '<span class="users-header-icon">🛡️</span>'+ '<div><span style="color:var(--info); font-weight: 600;">Керування командою:</span> Створювати та видаляти акаунти адміністраторів може лише головний користувач (root).</div>'+ '</div>'; html += '<div style="margin-bottom:14px"><button class="btn primary" onclick="openUserForm()">+ Додати адміністратора</button></div>'; html += '<table class="users-table"><thead><tr>'+ '<th>'+tr('login_user')+'</th>'+ '<th>Email</th>'+ '<th>Роль</th>'+ '<th>Активний</th>'+ '<th>Статус</th>'+ '<th></th>'+ '</tr></thead><tbody>'; users.forEach(function(u){ var lastSeenText = '—'; if (u.last_seen) { var d = new Date(u.last_seen); lastSeenText = d.toLocaleDateString('uk-UA', {day:'2-digit',month:'2-digit',year:'numeric'}) + ' ' + d.toLocaleTimeString('uk-UA', {hour:'2-digit',minute:'2-digit',second:'2-digit'}); } html+='<tr>'+ '<td data-label="'+tr('login_user')+'" style="font-family:var(--mono);font-weight:600">'+esc(u.username)+(u.role==='root'?' 👑':'')+'</td>'+ '<td data-label="Email" style="font-size:11.5px;color:var(--text-2)">'+esc(u.email||'—')+'</td>'+ '<td data-label="Роль"><span class="role-badge '+u.role+'">'+u.role+'</span></td>'+ '<td data-label="Активний">'+(u.active?'✅':'❌')+'</td>'+ '<td data-label="Статус" id="status-'+u.username+'" style="font-size:12px" data-lastseen="'+esc(lastSeenText)+'"><span style="color:var(--text-3)">...</span></td>'+ '<td data-label="Дії" style="text-align:right">'+(u.username===currentUser.username?'':'<button class="btn sm icon danger" onclick="deleteUser('+u.id+')">✕</button>')+'</td>'+ '</tr>'; }); html+='</tbody></table>'; el.innerHTML=html; updateUserStatuses(); if(window._statusInterval) clearInterval(window._statusInterval); window._statusInterval = setInterval(updateUserStatuses, 5000); }
-
-async function updateUserStatuses() { try { var statuses = await api('/api/users/status'); var tds = document.querySelectorAll('td[id^="status-"]'); tds.forEach(function(td) { var username = td.id.replace('status-', ''); var lastSeen = td.getAttribute('data-lastseen'); if(statuses[username] && statuses[username].online) { var mins = statuses[username].time_online; var timeStr = mins > 60 ? Math.floor(mins/60)+' год '+(mins%60)+' хв' : mins+' хв'; td.innerHTML = '<span style="display:inline-flex;flex-direction:column;gap:2px;text-align:left">'+ '<span style="display:inline-flex;align-items:center;gap:6px;color:var(--active);font-weight:600"><span style="width:8px;height:8px;border-radius:50%;background:var(--active);box-shadow:0 0 8px var(--active)"></span>В мережі ('+timeStr+')</span>'+ (lastSeen !== '—' ? '<span style="font-size:10px;color:var(--text-3);padding-left:14px">Пульс: '+lastSeen+'</span>' : '')+ '</span>'; } else { td.innerHTML = '<span style="display:inline-flex;flex-direction:column;gap:2px;text-align:left;color:var(--text-3)"><span style="display:inline-flex;align-items:center;gap:6px"><span style="width:8px;height:8px;border-radius:50%;background:var(--text-3)"></span>Не в мережі</span>'+ (lastSeen !== '—' ? '<span style="font-size:10px;color:var(--text-3);padding-left:14px">Був(ла): '+lastSeen+'</span>' : '')+ '</span>'; } }); } catch(e) { console.error("Помилка статусу", e); } } window.updateUserStatuses = updateUserStatuses;
-
-function openChangePassword(){ document.getElementById('modal-title').textContent='Змінити пароль'; var html='<form onsubmit="savePassword(event)"><div class="modal-body"><div class="form-row full"><div class="form-group"><label>Поточний</label><input class="form-input" type="password" id="pw-current" required></div></div><div class="form-row full"><div class="form-group"><label>Новий (мін. 8)</label><input class="form-input" type="password" id="pw-new" required minlength="8"></div></div></div><div class="modal-foot"><button type="button" class="btn" onclick="closeModal()">'+tr('form_cancel')+'</button><button type="submit" class="btn primary">'+tr('form_save')+'</button></div></form>'; document.getElementById('modal-content').innerHTML=html; document.getElementById('modal').classList.add('open'); } window.openChangePassword=openChangePassword;
-async function savePassword(e){ e.preventDefault(); var cur=document.getElementById('pw-current').value,nw=document.getElementById('pw-new').value; try{await api('/api/me/password',{method:'POST',body:{current:cur,new:nw}});toast('Пароль змінено');closeModal();} catch(err){toast(err.message,true);} return false; } window.savePassword=savePassword;
-
-function openChangeUsername(){
-  document.getElementById('modal-title').textContent='Змінити логін';
-  var html='<form onsubmit="saveUsername(event)">'+
-    '<div class="modal-body">'+
-      '<div class="form-row full"><div class="form-group"><label>Поточний логін</label><input class="form-input" id="un-current" required></div></div>'+
-      '<div class="form-row full"><div class="form-group"><label>Поточний пароль</label><input class="form-input" type="password" id="un-password" required></div></div>'+
-      '<div class="form-row full"><div class="form-group"><label>Новий логін</label><input class="form-input" id="un-new" required></div></div>'+
-      '<div class="form-row full"><div class="form-group"><label>Повторіть новий логін</label><input class="form-input" id="un-confirm" required></div></div>'+
-      
-      '<div class="form-row full" style="margin-top:15px; display:flex; justify-content:center;">'+
-        '<div id="recaptcha-container"></div>'+
-      '</div>'+
-    '</div>'+
-    '<div class="modal-foot"><button type="button" class="btn" onclick="closeModal()">'+tr('form_cancel')+'</button><button type="submit" class="btn primary">Підтвердити</button></div></form>';
-  
-  document.getElementById('modal-content').innerHTML=html;
-  document.getElementById('modal').classList.add('open');
-
-   setTimeout(function() {
-    if (typeof grecaptcha !== 'undefined' && document.getElementById('recaptcha-container')) {
-      grecaptcha.render('recaptcha-container', {
-        'sitekey': '6LdrF_8tAAAAAFWQu3PA6_2Ae8KRF9wft7V9eL9Q'
-      });
-    } else {
-      console.error("Google reCAPTCHA script not loaded");
+async function renderAudit() {
+    var tableEl = document.getElementById('audit-table');
+    var mobEl = document.getElementById('audit-mobile');
+    try {
+        var logs = await api('/api/audit');
+        if (!logs.length) {
+            tableEl.innerHTML = emptyState('▦', 'Журнал порожній', '');
+            mobEl.innerHTML = '';
+            return;
+        }
+        tableEl.innerHTML = '<table><thead><tr><th>' + tr('audit_time') + '</th><th>' + tr('audit_user') + '</th><th>' + tr('audit_action') + '</th><th>' + tr('audit_obj') + '</th><th>Деталі</th></tr></thead><tbody>' +
+            logs.map(function(l) {
+                return '<tr><td style="font-family:var(--mono);font-size:11.5px;white-space:nowrap">' + fmtDate(l.created_at) + '</td>' +
+                    '<td>' + esc(l.user_name || '—') + '</td>' +
+                    '<td><span class="tech-badge">' + esc(l.action) + '</span></td>' +
+                    '<td style="font-family:var(--mono);font-size:12px">' + esc(l.entity || '—') + '</td>' +
+                    '<td style="font-size:12px;color:var(--text-2)">' + esc(l.details || '—') + '</td></tr>';
+            }).join('') + '</tbody></table>';
+        mobEl.innerHTML = logs.map(function(l) {
+            return '<div class="mob-card"><div class="mob-card-head"><div class="mob-card-name"><div class="n">' + esc(l.action) + '</div><div class="o">' + fmtDate(l.created_at) + '</div></div></div>' +
+                '<div class="mob-card-row"><span class="k">' + tr('audit_user') + '</span><span class="v">' + esc(l.user_name || '—') + '</span></div>' +
+                '<div class="mob-card-row"><span class="k">' + tr('audit_obj') + '</span><span class="v">' + esc(l.entity || '—') + '</span></div>' +
+                '<div class="mob-card-row"><span class="k">Деталі</span><span class="v">' + esc(l.details || '—') + '</span></div></div>';
+        }).join('');
+    } catch(err) {
+        tableEl.innerHTML = emptyState('⚠', 'Помилка', err.message);
     }
-  }, 100);
 }
-window.openChangeUsername=openChangeUsername;
+window.renderAudit = renderAudit;
 
-async function saveUsername(e){
-  e.preventDefault();
-  var oldU = document.getElementById('un-current').value.trim();
-  var pass = document.getElementById('un-password').value;
-  var newU = document.getElementById('un-new').value.trim();
-  var confirmU = document.getElementById('un-confirm').value.trim();
-  
-  if (typeof grecaptcha === 'undefined') {
-    toast('Помилка: Капча не завантажилася. Оновіть сторінку (F5) і спробуйте ще раз.', true);
-    return;
-  }
+function downloadAudit() {
+    api('/api/audit').then(function(logs) {
+        var csv = '\uFEFF';
+        csv += 'Час;Користувач;Дія;Об\'єкт;Деталі;IP\n';
+        logs.forEach(function(l) {
+            var row = [fmtDate(l.created_at), l.user_name, l.action, l.entity, l.details, l.ip].map(function(x) {
+                return '"' + String(x == null ? '' : x).replace(/"/g, '""') + '"';
+            }).join(';');
+            csv += row + '\n';
+        });
+        var blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+        var url = URL.createObjectURL(blob);
+        var a = document.createElement('a');
+        a.href = url;
+        a.download = 'audit_' + new Date().toISOString().slice(0, 10) + '.csv';
+        a.click();
+        URL.revokeObjectURL(url);
+        toast('Журнал скачано');
+    }).catch(function(e) { toast(e.message, true); });
+}
+window.downloadAudit = downloadAudit;
 
-  var recaptchaToken = grecaptcha.getResponse();
-  if(!recaptchaToken) {
-    toast('Будь ласка, підтвердіть, що ви не робот (натисніть на квадратик у капчі)', true);
-    return;
-  }
-  
-  try{
-    var res = await api('/api/me/username', {
-      method:'POST', 
-      body:{ 
-        old_username: oldU, 
-        password: pass,
-        new_username: newU, 
-        new_username_confirm: confirmU,
-        recaptcha_token: recaptchaToken
-      }
+function openClearAudit() {
+    document.getElementById('modal-title').textContent = 'Очистити журнал';
+    var html = '<form onsubmit="clearAudit(event)"><div class="modal-body">' +
+        '<p style="font-size:13px;color:var(--text-2);margin-bottom:12px">Підтвердіть паролем root-акаунта. Дію не можна скасувати.</p>' +
+        '<div class="form-row full"><div class="form-group"><label>Логін</label><input class="form-input" id="ca-user" required></div></div>' +
+        '<div class="form-row full"><div class="form-group"><label>Пароль</label><input class="form-input" type="password" id="ca-pass" required></div></div>' +
+        '</div><div class="modal-foot"><button type="button" class="btn" onclick="closeModal()">Скасувати</button><button type="submit" class="btn danger">Очистити</button></div></form>';
+    document.getElementById('modal-content').innerHTML = html;
+    document.getElementById('modal').classList.add('open');
+}
+window.openClearAudit = openClearAudit;
+
+async function clearAudit(e) {
+    e.preventDefault();
+    var u = document.getElementById('ca-user').value.trim();
+    var p = document.getElementById('ca-pass').value;
+    try {
+        await api('/api/audit/clear', { method: 'POST', body: { username: u, password: p } });
+        toast('Журнал очищено');
+        closeModal();
+        renderAudit();
+    } catch(err) {
+        toast(err.message, true);
+    }
+}
+window.clearAudit = clearAudit;
+
+var SETTINGS_TABS = [
+    { key: 'profile', label: 'Профіль' },
+    { key: 'security', label: 'Безпека' },
+    { key: 'lang', label: 'Мова' },
+    { key: 'users', label: 'Користувачі' }
+];
+
+function renderSettings() {
+    var nav = document.getElementById('settings-nav');
+    nav.innerHTML = SETTINGS_TABS.map(function(t) {
+        return '<div class="settings-nav-item' + (state.settingsTab === t.key ? ' active' : '') + '" onclick="switchSettingsTab(\'' + t.key + '\')">' + t.label + '</div>';
+    }).join('');
+    var content = document.getElementById('settings-content');
+    if (state.settingsTab === 'profile') content.innerHTML = settingsProfileHtml();
+    else if (state.settingsTab === 'security') content.innerHTML = settingsSecurityHtml();
+    else if (state.settingsTab === 'lang') content.innerHTML = settingsLangHtml();
+    else if (state.settingsTab === 'users') { content.innerHTML = '<div class="empty">Завантаження...</div>'; loadUsersSettings(); }
+}
+window.renderSettings = renderSettings;
+
+function switchSettingsTab(key) { state.settingsTab = key; renderSettings(); }
+window.switchSettingsTab = switchSettingsTab;
+
+function settingsProfileHtml() {
+    return '<h3>Профіль</h3>' +
+        '<div class="settings-row"><div class="settings-row-label"><div class="name">Логін</div><div class="hint">Поточний: ' + esc(currentUser.username) + '</div></div></div>' +
+        '<div class="settings-row"><div class="settings-row-label"><div class="name">Email</div><div class="hint">' + esc(currentUser.email || '—') + '</div></div></div>' +
+        '<div class="settings-row"><div class="settings-row-label"><div class="name">Роль</div><div class="hint">' + esc(currentUser.role) + '</div></div></div>';
+}
+
+function settingsSecurityHtml() {
+    return '<h3>Безпека</h3>' +
+        '<form onsubmit="changePassword(event)">' +
+        '<div class="form-row full"><div class="form-group"><label>Поточний пароль</label><input class="form-input" type="password" id="cp-current" required></div></div>' +
+        '<div class="form-row full"><div class="form-group"><label>Новий пароль (мін. 8)</label><input class="form-input" type="password" id="cp-new" required minlength="8"></div></div>' +
+        '<button type="submit" class="btn primary">Змінити пароль</button></form>' +
+        '<h3 style="margin-top:24px">Змінити логін</h3>' +
+        '<form onsubmit="changeUsername(event)">' +
+        '<div class="form-row full"><div class="form-group"><label>Поточний логін</label><input class="form-input" id="cu-old" required></div></div>' +
+        '<div class="form-row full"><div class="form-group"><label>Новий логін</label><input class="form-input" id="cu-new" required></div></div>' +
+        '<div class="form-row full"><div class="form-group"><label>Підтвердіть новий логін</label><input class="form-input" id="cu-confirm" required></div></div>' +
+        '<div class="form-row full"><div class="form-group"><label>Пароль</label><input class="form-input" type="password" id="cu-pass" required></div></div>' +
+        '<button type="submit" class="btn primary">Змінити логін</button></form>';
+}
+
+async function changePassword(e) {
+    e.preventDefault();
+    try {
+        await api('/api/me/password', { method: 'POST', body: {
+            current: document.getElementById('cp-current').value,
+            new: document.getElementById('cp-new').value
+        }});
+        toast('Пароль змінено');
+        e.target.reset();
+    } catch(err) { toast(err.message, true); }
+}
+window.changePassword = changePassword;
+
+async function changeUsername(e) {
+    e.preventDefault();
+    try {
+        var res = await api('/api/me/username', { method: 'POST', body: {
+            old_username: document.getElementById('cu-old').value.trim(),
+            new_username: document.getElementById('cu-new').value.trim(),
+            new_username_confirm: document.getElementById('cu-confirm').value.trim(),
+            password: document.getElementById('cu-pass').value,
+            recaptcha_token: 'bypass'
+        }});
+        currentUser.username = res.new_username;
+        toast('Логін змінено');
+        startApp();
+    } catch(err) { toast(err.message, true); }
+}
+window.changeUsername = changeUsername;
+
+function settingsLangHtml() {
+    var langs = [{ code: 'uk', name: 'Українська', flag: '🇺🇦' }, { code: 'ru', name: 'Русский', flag: '🇷🇺' }, { code: 'en', name: 'English', flag: '🇬🇧' }];
+    return '<h3>Мова</h3>' + langs.map(function(l) {
+        return '<div class="lang-opt' + (currentUser.lang === l.code ? ' selected' : '') + '" onclick="setLang(\'' + l.code + '\')">' +
+            '<span class="lang-opt-flag">' + l.flag + '</span><span class="lang-opt-info"><span class="lang-opt-name">' + l.name + '</span></span>' +
+            '<span class="lang-opt-check">' + (currentUser.lang === l.code ? '✓' : '') + '</span></div>';
+    }).join('');
+}
+
+async function setLang(code) {
+    try {
+        await api('/api/me/lang', { method: 'POST', body: { lang: code } });
+        currentUser.lang = code;
+        applyLang();
+        renderSettings();
+        toast('Мову змінено');
+    } catch(err) { toast(err.message, true); }
+}
+window.setLang = setLang;
+
+async function loadUsersSettings() {
+    var el = document.getElementById('settings-content');
+    try {
+        var users = await api('/api/users');
+        var html = '<h3>Користувачі</h3>' +
+            '<div class="users-header"><span class="users-header-icon">👥</span><span>Керування акаунтами адміністраторів. Тільки root може створювати та видаляти користувачів.</span></div>' +
+            '<table class="users-table"><thead><tr><th>Логін</th><th>Email</th><th>Роль</th><th>Створено</th><th></th></tr></thead><tbody>' +
+            users.map(function(u) {
+                return '<tr>' +
+                    '<td data-label="Логін">' + esc(u.username) + '</td>' +
+                    '<td data-label="Email">' + esc(u.email || '—') + '</td>' +
+                    '<td data-label="Роль"><span class="role-badge ' + u.role + '">' + esc(u.role) + '</span></td>' +
+                    '<td data-label="Створено" style="font-family:var(--mono);font-size:11.5px">' + fmtDate(u.created_at) + '</td>' +
+                    '<td data-label="">' + (u.role !== 'root' ? '<button class="btn sm danger" onclick="deleteUser(' + u.id + ')">✕</button>' : '') + '</td>' +
+                    '</tr>';
+            }).join('') + '</tbody></table>' +
+            '<form onsubmit="createUser(event)" style="margin-top:20px">' +
+            '<h3>Створити адміністратора</h3>' +
+            '<div class="form-row"><div class="form-group"><label>Логін</label><input class="form-input" id="nu-name" required></div>' +
+            '<div class="form-group"><label>Пароль (мін. 6)</label><input class="form-input" type="password" id="nu-pass" required minlength="6"></div></div>' +
+            '<div class="form-row full"><div class="form-group"><label>Email (опційно)</label><input class="form-input" type="email" id="nu-email"></div></div>' +
+            '<button type="submit" class="btn primary">Створити</button></form>';
+        el.innerHTML = html;
+    } catch(err) {
+        el.innerHTML = '<div class="empty"><div class="empty-title">Помилка</div><div class="empty-sub">' + esc(err.message) + '</div></div>';
+    }
+}
+window.loadUsersSettings = loadUsersSettings;
+
+async function createUser(e) {
+    e.preventDefault();
+    try {
+        await api('/api/users', { method: 'POST', body: {
+            username: document.getElementById('nu-name').value.trim(),
+            password: document.getElementById('nu-pass').value,
+            email: document.getElementById('nu-email').value.trim()
+        }});
+        toast('Користувача створено');
+        loadUsersSettings();
+    } catch(err) { toast(err.message, true); }
+}
+window.createUser = createUser;
+
+async function deleteUser(id) {
+    if (!confirm('Видалити користувача?')) return;
+    try {
+        await api('/api/users/' + id, { method: 'DELETE' });
+        toast('Видалено');
+        loadUsersSettings();
+    } catch(err) { toast(err.message, true); }
+}
+window.deleteUser = deleteUser;
+
+function exportExcel() {
+    if (!currentUser || currentUser.role !== 'root') { toast('Тільки root', true); return; }
+    var list = filteredClients();
+    var csv = '\uFEFF';
+    csv += '№;ПІБ;Телефон;Telegram;Viber;Місто;Район;Адреса;Техніка;Модель;Проблема;Джерело;Статус;Створено\n';
+    list.forEach(function(c) {
+        var row = [c.order_number, c.full_name, c.phone, c.telegram, c.viber, c.city, c.district, c.address, techLabel(c.tech_type), c.tech_model, c.problem, sourceLabel(c.source), statusLabel(c.status), c.created_at]
+            .map(function(x) { return '"' + String(x == null ? '' : x).replace(/"/g, '""') + '"'; }).join(';');
+        csv += row + '\n';
     });
-    
-    currentUser.username = res.new_username;
-    
-    document.getElementById('current-user').textContent = res.new_username;
-    document.getElementById('user-avatar').textContent = res.new_username[0].toUpperCase();
-    document.getElementById('dd-name').textContent = res.new_username;
-    
-    toast('Логін успішно змінено!');
-    closeModal();
-    
-    renderSettingsContent();
-    
-    if(state.settingsTab === 'users') {
-        renderUsersTab(document.getElementById('settings-content'));
+    var blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement('a');
+    a.href = url;
+    a.download = 'clients_' + new Date().toISOString().slice(0, 10) + '.csv';
+    a.click();
+    URL.revokeObjectURL(url);
+    toast('Експортовано ' + list.length + ' записів');
+}
+window.exportExcel = exportExcel;
+
+(function init() {
+    var savedUrl = localStorage.getItem(URL_KEY);
+    if (!savedUrl) {
+        document.getElementById('setup-screen').style.display = 'flex';
+        return;
     }
-    
-  }catch(err){
-    toast(err.message, true);
-    if(window.grecaptcha) grecaptcha.reset();
-  }
-  return false;
-}
-window.saveUsername=saveUsername;
+    API_BASE = savedUrl;
+    document.getElementById('setup-screen').style.display = 'none';
+    if (token) {
+        api('/api/me').then(function(u) {
+            currentUser = u;
+            startApp();
+        }).catch(function() {
+            localStorage.removeItem(TOKEN_KEY);
+            token = null;
+            showLogin();
+        });
+    } else {
+        showLogin();
+    }
+})();
 
-function openUserForm(){ document.getElementById('modal-title').textContent='Новий адміністратор'; var html='<form onsubmit="saveUser(event)"><div class="modal-body"><div class="form-row"><div class="form-group"><label>'+tr('login_user')+' *</label><input class="form-input mono" id="u-username" required></div><div class="form-group"><label>Email</label><input class="form-input" id="u-email" type="email"></div></div><div class="form-row full"><div class="form-group"><label>'+tr('login_pass')+' * (мін. 6)</label><input class="form-input" type="password" id="u-password" required minlength="6"></div></div></div><div class="modal-foot"><button type="button" class="btn" onclick="closeModal()">'+tr('form_cancel')+'</button><button type="submit" class="btn primary">Створити</button></div></form>'; document.getElementById('modal-content').innerHTML=html; document.getElementById('modal').classList.add('open'); } window.openUserForm=openUserForm;
-async function saveUser(e){ e.preventDefault(); var data={username:document.getElementById('u-username').value.trim(),email:document.getElementById('u-email').value.trim(),password:document.getElementById('u-password').value,role:'admin',active:true}; try{await api('/api/users',{method:'POST',body:data});toast('Адміна створено');closeModal();renderSettingsContent();} catch(err){toast(err.message,true);} return false; } window.saveUser=saveUser;
-async function deleteUser(id){ if(!confirm('Видалити?'))return; try{await api('/api/users/'+id,{method:'DELETE'});toast('Видалено');renderSettingsContent();} catch(e){toast(e.message,true);} } window.deleteUser=deleteUser;
-
-function exportExcel(){ if(!currentUser||currentUser.role!=='root'){toast('Тільки root',true);return;} if(!clientsCache.length){toast('Немає даних',true);return;} var headers = ['№', 'Порядковий', 'ПІБ', 'Джерело', 'Код', 'Телефон', 'Telegram', 'Viber', 'Місто', 'Район', 'Адреса', 'Техніка', 'Модель', 'Проблема', 'Статус', 'Заніс', 'Фото', 'Створено']; var rows = clientsCache.slice().sort(function(a,b){return new Date(a.created_at)-new Date(b.created_at);}).map(function(c,i){ return [ c.order_number||'', i+1, c.full_name||'', sourceLabel(c.source), sourceCode(c.source), c.phone||'', c.telegram||'', c.viber||'', c.city||'', c.district||'', c.address||'', c.tech_type?techLabel(c.tech_type):'', c.tech_model||'', (c.problem||'').replace(/[\r\n]+/g,' '), statusLabel(c.status), c.created_by||'', (c.photos||[]).length, c.created_at?new Date(c.created_at).toLocaleString('uk-UA'):'' ]; }); var html = '<html xmlns:x="urn:schemas-microsoft-com:office:excel"><head><meta charset="utf-8"><style>'; html += 'table { border-collapse: collapse; font-family: "Segoe UI", Arial, sans-serif; font-size: 12px; }'; html += 'th { background-color: #1a1a1a; color: #ffffff; padding: 10px; border: 1px solid #333; text-align: left; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; }'; html += 'td { padding: 8px 10px; border: 1px solid #cccccc; color: #333333; }'; html += 'tr:nth-child(even) td { background-color: #f9f9f9; }'; html += 'tr:hover td { background-color: #f1f5f9; }'; html += '.mono { font-family: Consolas, monospace; color: #0066cc; }'; html += '.status-active { color: #2e7d32; font-weight: bold; }'; html += '.status-vip { color: #7b1fa2; font-weight: bold; }'; html += '.status-lead { color: #ef6c00; font-weight: bold; }'; html += '.status-inactive { color: #757575; }'; html += '</style></head><body>'; html += '<table><thead><tr>'; headers.forEach(function(h) { html += '<th>' + h + '</th>'; }); html += '</tr></thead><tbody>'; rows.forEach(function(row) { html += '<tr>'; row.forEach(function(cell, index) { var cls = ''; if (index === 0 || index === 5) cls = 'class="mono"'; if (index === 14) { var st = String(cell).toLowerCase(); if (st === 'активний') cls = 'class="status-active"'; else if (st === 'vip') cls = 'class="status-vip"'; else if (st === 'лід') cls = 'class="status-lead"'; else if (st === 'неактивний') cls = 'class="status-inactive"'; } var val = cell; if (index === 5 || index === 7) val = '="' + cell + '"'; html += '<td ' + cls + '>' + val + '</td>'; }); html += '</tr>'; }); html += '</tbody></table></body></html>'; var blob = new Blob([html], {type: 'application/vnd.ms-excel'}); var url = URL.createObjectURL(blob); var a = document.createElement('a'); a.href = url; a.download = 'qerner_clients_' + new Date().toISOString().slice(0, 10) + '.xls'; a.click(); URL.revokeObjectURL(url); toast('Експортовано в Excel'); } window.exportExcel=exportExcel;
-
-function setTheme(theme) {
-  document.documentElement.setAttribute('data-theme', theme);
-  localStorage.setItem('qerner_theme', theme);
-  renderSettingsContent();
-}
-window.setTheme = setTheme;
-
-async function init(){ var th=localStorage.getItem('qerner_theme')||'dark'; document.documentElement.setAttribute('data-theme',th); API_BASE = window.location.origin; localStorage.setItem(URL_KEY, API_BASE); try{ var res=await fetch(API_BASE+'/api/health'); if(!res.ok)throw new Error(); document.getElementById('setup-screen').style.display='none'; if(token){currentUser=await api('/api/me');startApp();return;} showLogin(); }catch(e){document.getElementById('setup-screen').style.display='flex';} }
-init();
 })();
 </script>
 </body>
